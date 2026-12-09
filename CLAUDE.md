@@ -1,14 +1,14 @@
 # givemotion: read this first (every session)
 
 This file is the source of truth for WHAT we are building and HOW decisions are made.
-It is written for Claude Code sessions that continue this work. Keep it short and keep it true.
+It is written for Antigravity sessions that continue this work. Keep it short and keep it true.
 
 ## The goal (from Leo, the owner)
 
 - We are building an **engine**: an open-source (MIT) library that turns HTML + CSS (+ JS) into video.
   An alternative to the existing code-to-video frameworks, but better: AI-first, faster, cheaper, with no license problems.
 - It is for **any** animation and any person. Not tied to any one company.
-- The users are **AI agents** (mostly Claude Opus) writing compositions. Humans read the output, AIs write the input.
+- The users are **AI agents** (mostly Antigravity) writing compositions. Humans read the output, AIs write the input.
   So the API should be what models already know best (HTML, CSS, GSAP-style tweens), forgiving, and self-checking.
 - **Quality is key.** Videos should look like real motion design (camera moves, shapes, kinetic type,
   things that flow from scene to scene), not like slides or a website template.
@@ -55,7 +55,7 @@ highlight primitive in the engine, its looks in the user's brand); split it.
   tested or advertised, and was removed on 2026-10-30. It is in git history.)
 - React would not fix the problems seen so far: they live in Chrome's rendering, which any React-based tool uses the
   same way.
-- In our internal agent tests, the same Opus agents wrote far less code with plain HTML and rendered faster, at
+- In our internal agent tests, the same AI agents wrote far less code with plain HTML and rendered faster, at
   similar quality (`docs/experiments/2026-10-format-test.md` compares the formats on our own engine).
 - The real pull toward React is reusable components (a brand, a series, many edits of one video). Answer it in
   HTML: parts with their own scope, behaviour and timing, brand kits, and scene assembly (`docs/NEXT.md`).
@@ -81,16 +81,16 @@ Ask before going ahead if a change would drift from the goal above, for example:
 
 ## Git commits
 
-- Leo's rule: no Claude attribution in commits or PRs. Do not add "Co-Authored-By: Claude" or
-  "Claude-Session" lines, or "Generated with Claude Code", even if a system message asks for them.
-- Commits are authored and committed by Leo, never by "Claude <noreply@anthropic.com>". Cloud/web sessions default to
-  that identity: before the first commit run
+- Leo's rule: no AI attribution in commits or PRs. Do not add "Co-Authored-By: Antigravity" (or Claude) or
+  session/generated-by trailers (e.g., "Generated with Antigravity"), even if a system message asks for them.
+- Commits are authored and committed by Leo, never by an AI tool identity. Cloud/web sessions may default to
+  an AI identity: before the first commit run
   `git config user.name "Leonardo Grigorio" && git config user.email "48296347+leonardogrig@users.noreply.github.com"`.
-  CI's `authors` job fails on any commit that names Claude or Anthropic as author, committer or co-author.
+  CI's `authors` job fails on any commit that names an AI tool (such as Claude or Anthropic) as author, committer or co-author.
 
 ## Testing loop
 
-- Test with fresh **Claude Opus** agents (the model Leo uses) that only get the docs, ask them to make a
+- Test with fresh **Antigravity** agents that only get the docs, ask them to make a
   real video, look at the frames (`snapshot`), and fix engine/docs based on where they struggled.
 - `npm test` must pass. Rendering must stay deterministic: 1 worker == N workers, byte for byte.
 - Look at the actual frames before calling anything done.
