@@ -1,0 +1,441 @@
+<!doctype html>
+<!--
+  DIRECTION — Mr. Nut Explains (10s Test Reel)
+  Look: Cartoon Explainer (#fff8eb cream, #1e1b2e thick ink outlines, #ff6b35 orange, #2ec4b6 teal, #ffd166 yellow, #e63946 rage red).
+  Type: Nunito 900 headlines & comic captions; Caveat 700 hand-drawn callout pill.
+  Format: 1080x1920 Facebook Reels (safe-zone: top 220px, bottom 380px, sides 60px).
+  Shot list:
+    0.0–3.0s  [Angry]    Frame-0 hook slam + red rage pulse + headline "WATERMELON SEEDS?!"
+    3.0–5.6s  [Angry]    Zoom punch + "$#@%!" cartoon censor bar slam + scrambled roast subtitles
+    5.6–8.0s  [Contempt -> Disgust]  Fact card "STOMACH ACID = pH 1.5" + expression snap
+    8.0–10.0s [Happiness] Mid-jump celebration + confetti burst + "MR. NUT EXPLAINS" CTA lockup
+-->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="10" data-safe-zone="reels" data-bpm="120">
+<head>
+  <link rel="stylesheet" href="brand/kit.css">
+  <style>
+    .scene {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .cam-wrap {
+      position: absolute;
+      inset: 0;
+    }
+
+    /* Animated spinning comic sunburst */
+    .sunburst {
+      position: absolute;
+      left: 50%;
+      top: 46%;
+      width: 2400px;
+      height: 2400px;
+      margin: -1200px 0 0 -1200px;
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(255, 107, 53, 0.09) 0deg 10deg,
+        transparent 10deg 20deg
+      );
+      pointer-events: none;
+    }
+
+    /* Speed lines around mascot for angry hits */
+    .rays {
+      position: absolute;
+      left: 540px;
+      top: 900px;
+      pointer-events: none;
+    }
+    .rays i {
+      position: absolute;
+      left: 0;
+      top: -4px;
+      width: 440px;
+      height: 10px;
+      border-radius: 6px;
+      background: linear-gradient(90deg, transparent, var(--ink) 55%, var(--danger));
+      transform-origin: 0 50%;
+      rotate: calc(var(--i) * 22.5deg);
+      opacity: 0;
+    }
+
+    /* Top brand eyebrow (inside Reels safe zone: top >= 230px) */
+    .top-bar {
+      position: absolute;
+      top: 235px;
+      left: 72px;
+      right: 72px;
+      display: flex;
+      justify-content: center;
+      z-index: 6;
+    }
+    .brand-pill {
+      padding: 10px 28px;
+      font-size: 32px;
+      background: var(--yellow);
+      transform: rotate(-1.5deg);
+    }
+
+    /* Headline band (top: 325px - 560px) */
+    .headline-band {
+      position: absolute;
+      top: 325px;
+      left: 72px;
+      right: 72px;
+      height: 230px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      z-index: 5;
+    }
+    .headline {
+      position: absolute;
+      width: 100%;
+      font-size: 98px;
+      line-height: 0.96;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--accent);
+      -webkit-text-stroke: 6px var(--ink);
+      paint-order: stroke fill;
+      text-shadow: 8px 8px 0 var(--ink);
+      margin: 0;
+    }
+    .headline span {
+      display: block;
+      color: var(--yellow);
+    }
+    #hl-2 {
+      font-size: 92px;
+      color: var(--danger);
+      opacity: 0;
+    }
+    #hl-3 {
+      opacity: 0;
+    }
+    .fact-card {
+      display: inline-block;
+      background: var(--surface);
+      border: 6px solid var(--ink);
+      border-radius: 26px;
+      box-shadow: 10px 10px 0 var(--ink);
+      padding: 20px 40px;
+      transform: rotate(-1.5deg);
+      -webkit-text-stroke: 0;
+      text-shadow: none;
+    }
+    .fact-card .label {
+      font-size: 34px;
+      font-weight: 900;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+    .fact-card .big {
+      font-size: 76px;
+      font-weight: 900;
+      color: #c92a2a;
+      line-height: 1;
+      margin: 0;
+    }
+    #hl-4 {
+      opacity: 0;
+      font-size: 92px;
+      color: #0ca678;
+    }
+    #hl-4 span {
+      color: #f59f00;
+    }
+
+    /* Mascot stage (center band: top 555px - 1225px) */
+    .mascot-stage {
+      position: absolute;
+      left: 50%;
+      top: 545px;
+      width: 680px;
+      height: 680px;
+      margin-left: -340px;
+      transform-origin: 50% 85%;
+      mix-blend-mode: multiply;
+      z-index: 4;
+    }
+    .pose {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      opacity: 0;
+    }
+    #pose-anger {
+      opacity: 1;
+    }
+
+    /* Cartoon censor stamp over mouth */
+    .censor-bar {
+      position: absolute;
+      left: 50%;
+      top: 845px;
+      width: 460px;
+      height: 112px;
+      line-height: 100px;
+      margin-left: -230px;
+      padding: 0 24px;
+      background: var(--ink);
+      color: #fff3bf;
+      border: 6px solid #c92a2a;
+      border-radius: 16px;
+      box-shadow: 10px 10px 0 rgba(30, 27, 46, 0.35);
+      font-size: 70px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-align: center;
+      transform: rotate(-5deg) scale(0.2);
+      opacity: 0;
+      z-index: 7;
+    }
+
+    /* Subtitle band (above Reels bottom 380px safe zone -> bottom: 420px) */
+    .subtitle-band {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      bottom: 420px;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 8;
+    }
+    .sub-box {
+      background: var(--surface);
+      border: 6px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 10px 10px 0 var(--ink);
+      padding: 24px 34px;
+      text-align: center;
+      font-size: 56px;
+      line-height: 1.15;
+      font-weight: 900;
+      color: var(--ink);
+      text-transform: uppercase;
+      max-width: 920px;
+    }
+    .sub-word {
+      display: inline-block;
+      margin: 0 9px;
+      transition: none;
+    }
+    .sub-word.active {
+      color: #d9480f;
+      transform: scale(1.1);
+    }
+    .sub-word.censor {
+      display: inline-block;
+      background: #c92a2a;
+      color: #fff3bf;
+      padding: 2px 14px;
+      border: 4px solid var(--ink);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--ink);
+      letter-spacing: 0.06em;
+    }
+
+    /* White comic flash */
+    .flash {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene" id="s1">
+    <div class="cam-wrap" id="cam">
+      <div class="sunburst" id="sunburst"></div>
+      <div class="comic-dots"></div>
+      <div class="angry-vignette" id="rage"></div>
+      <div class="rays" id="rays"></div>
+
+      <div class="top-bar">
+        <div class="cartoon-badge brand-pill" data-pulse="beat 0.04 0.2">MR. NUT EXPLAINS</div>
+      </div>
+
+      <div class="headline-band">
+        <h1 class="headline" id="hl-1" data-expect="in-by 0.3; hold 2.2; gone-by 3.1">WATERMELON<span>SEEDS?!</span></h1>
+        <h2 class="headline" id="hl-2" data-expect="in-by 3.4; hold 1.8; gone-by 5.6">YOU SKUPID<span>$#@%!</span></h2>
+        <div class="headline" id="hl-3" data-expect="in-by 6.0; hold 1.6; gone-by 8.1">
+          <div class="fact-card">
+            <p class="label">YOUR STOMACH IS</p>
+            <p class="big">pH 1.5 ACID!</p>
+          </div>
+        </div>
+        <h2 class="headline" id="hl-4" data-expect="in-by 8.5; hold 1.2">FOLLOW FOR<span>LOUD FACTS!</span></h2>
+      </div>
+
+      <div class="mascot-stage" id="mascot">
+        <img class="mascot-img pose" id="pose-anger" src="assets/anger.jpg" alt="Angry Mr. Nut">
+        <img class="mascot-img pose" id="pose-contempt" src="assets/contempt.jpg" alt="Contempt Mr. Nut">
+        <img class="mascot-img pose" id="pose-disgust" src="assets/disgust.jpg" alt="Disgust Mr. Nut">
+        <img class="mascot-img pose" id="pose-happiness" src="assets/happiness.jpg" alt="Happy Mr. Nut">
+      </div>
+
+      <div class="censor-bar" id="censor-bar">$#@%!</div>
+
+      <div class="subtitle-band">
+        <div class="sub-box" id="sub-box" data-check="carry-ok"></div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <script>
+    // Build 16 comic speed rays
+    const rays = document.getElementById('rays');
+    for (let i = 0; i < 16; i++) {
+      rays.insertAdjacentHTML('beforeend', `<i style="--i:${i}"></i>`);
+    }
+
+    // Main choreography timeline (10.0s)
+    const tl = gm.timeline('#s1');
+
+    // Ambient sunburst rotation
+    tl.to('#sunburst', { rotate: 45, duration: 10, ease: 'linear' }, 0);
+
+    // BEAT 1 (0.0 - 3.0s): Frame-0 Angry Hook + Squash & Stretch Bounce
+    tl.fromTo('#mascot', { scaleX: 1.08, scaleY: 0.92, y: 12 }, { scaleX: 1, scaleY: 1, y: 0, duration: 0.45, ease: 'elastic.out(1.1, 0.4)' }, 0)
+      .fromTo('#hl-1', { scale: 1.18, rotate: -3 }, { scale: 1, rotate: -1, duration: 0.4, ease: 'back.out(1.8)' }, 0)
+      .fromTo('#rage', { opacity: 0.75 }, { opacity: 0.2, duration: 0.6, ease: 'power2.out' }, 0)
+      .to('#mascot', { y: -14, scaleY: 1.03, scaleX: 0.98, duration: 0.35, repeat: 4, yoyo: true, ease: 'sine.inOut' }, 0.5);
+
+    // BEAT 2 (3.0 - 5.6s): Angry Zoom Punch + "$#@%!" Cartoon Censor Slam
+    tl.to('#hl-1', { scale: 0.6, opacity: 0, duration: 0.18, ease: 'power2.in' }, 2.85)
+      .fromTo('#hl-2', { opacity: 1, scale: 1.5, rotate: 4 }, { scale: 1, rotate: -2, duration: 0.32, ease: 'back.out(2.2)' }, 3.0)
+      .to('#mascot', { scale: 1.24, y: 24, duration: 0.22, ease: 'expo.out' }, 3.0)
+      .fromTo('#censor-bar', { opacity: 1, scale: 1.8, rotate: -14 }, { scale: 1, rotate: -5, duration: 0.25, ease: 'back.out(2.4)' }, 3.35)
+      .fromTo('#rage', { opacity: 0.95 }, { opacity: 0.35, duration: 0.5, ease: 'power2.out' }, 3.0)
+      .fromTo('#flash', { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: 'power2.out' }, 3.0)
+      .fromTo('#rays i', { x: 120, scaleX: 0.3, opacity: 1 }, { x: 560, scaleX: 1, opacity: 0, duration: 0.45, ease: 'expo.out', stagger: { each: 0.006, from: 'random' } }, 3.0)
+      .to('#censor-bar', { scale: 0.2, opacity: 0, duration: 0.18, ease: 'power2.in' }, 5.35)
+      .to('#hl-2', { opacity: 0, y: -40, duration: 0.18, ease: 'power2.in' }, 5.38);
+
+    // BEAT 3 (5.6 - 8.0s): Contempt -> Disgust + Stomach Acid Fact Card
+    tl.set('#pose-anger', { opacity: 0 }, 5.55)
+      .set('#pose-contempt', { opacity: 1 }, 5.55)
+      .to('#mascot', { scale: 1.02, y: 0, duration: 0.28, ease: 'back.out(1.6)' }, 5.55)
+      .fromTo('#hl-3', { opacity: 1, y: -90, scale: 0.8 }, { y: 0, scale: 1, duration: 0.38, ease: 'back.out(1.7)' }, 5.6)
+      .to('#rage', { opacity: 0, duration: 0.3 }, 5.6)
+      // Snap to Disgust at 6.85s
+      .set('#pose-contempt', { opacity: 0 }, 6.85)
+      .set('#pose-disgust', { opacity: 1 }, 6.85)
+      .fromTo('#mascot', { scaleX: 1.12, scaleY: 0.9, rotate: -4 }, { scaleX: 1.04, scaleY: 1, rotate: 0, duration: 0.32, ease: 'elastic.out(1, 0.45)' }, 6.85)
+      .to('#hl-3', { opacity: 0, scale: 0.75, duration: 0.18, ease: 'power2.in' }, 7.82);
+
+    // BEAT 4 (8.0 - 10.0s): Happiness Jump + Confetti + CTA Lockup
+    tl.set('#pose-disgust', { opacity: 0 }, 8.0)
+      .set('#pose-happiness', { opacity: 1 }, 8.0)
+      .fromTo('#mascot', { y: 90, scaleY: 0.84, scaleX: 1.14 }, { y: -12, scaleY: 1.02, scaleX: 1.02, duration: 0.42, ease: 'back.out(2.0)' }, 8.0)
+      .to('#mascot', { y: 8, duration: 0.45, repeat: 3, yoyo: true, ease: 'sine.inOut' }, 8.45)
+      .fromTo('#hl-4', { opacity: 1, scale: 0.65, rotate: 4 }, { scale: 1, rotate: -1, duration: 0.38, ease: 'back.out(1.9)' }, 8.02)
+      .fromTo('#flash', { opacity: 0.35 }, { opacity: 0, duration: 0.16 }, 8.0);
+
+    // Camera shakes & comic bursts
+    gm.camera('#cam')
+      .shake(0.05, { amount: 16, duration: 0.35 })
+      .shake(3.0, { amount: 24, duration: 0.42 })
+      .shake(3.35, { amount: 18, duration: 0.3 })
+      .shake(6.85, { amount: 10, duration: 0.22 });
+
+    gm.burst('#s1', { at: 3.0, kind: 'sparks', x: 540, y: 880, count: 48, speed: 1500, spread: 360, colors: ['#ff6b35', '#ffd166', '#e63946', '#1e1b2e'], behind: '#mascot' });
+    gm.burst('#s1', { at: 8.02, kind: 'confetti', x: 540, y: 760, count: 60, speed: 1200, spread: 160, angle: -90, colors: ['#ff6b35', '#2ec4b6', '#ffd166', '#3a86ff', '#ff4d8d'], behind: '#mascot' });
+
+    // Deterministic random-character censored subtitles (frame-exact!)
+    const PAGES = [
+      {
+        start: 0.0, end: 3.0,
+        words: [
+          { text: 'HEY!', s: 0.0, e: 0.45 },
+          { text: 'YOU', s: 0.45, e: 0.75 },
+          { text: 'STILL', s: 0.75, e: 1.1 },
+          { text: 'THINK', s: 1.1, e: 1.45 },
+          { text: 'SEEDS', s: 1.45, e: 1.9 },
+          { text: 'GROW', s: 1.9, e: 2.3 },
+          { text: 'IN', s: 2.3, e: 2.5 },
+          { text: 'YOU?!', s: 2.5, e: 3.0 }
+        ]
+      },
+      {
+        start: 3.0, end: 5.55,
+        words: [
+          { text: 'YOU', s: 3.0, e: 3.3 },
+          { text: 'SKUPID', s: 3.3, e: 3.75 },
+          { text: 'MOTHER', s: 3.75, e: 4.1, censor: true, len: 6 },
+          { text: 'OF', s: 4.1, e: 4.35 },
+          { text: 'GOD!', s: 4.35, e: 4.7 },
+          { text: 'FREAKING', s: 4.7, e: 5.15, censor: true, len: 5 },
+          { text: 'IDIOT!', s: 5.15, e: 5.55 }
+        ]
+      },
+      {
+        start: 5.55, end: 8.0,
+        words: [
+          { text: 'YOUR', s: 5.55, e: 5.85 },
+          { text: 'STOMACH', s: 5.85, e: 6.3 },
+          { text: 'IS', s: 6.3, e: 6.5 },
+          { text: 'ACID,', s: 6.5, e: 6.95 },
+          { text: 'NOT', s: 6.95, e: 7.25 },
+          { text: 'A', s: 7.25, e: 7.4 },
+          { text: 'FLOWERPOT!', s: 7.4, e: 8.0 }
+        ]
+      },
+      {
+        start: 8.0, end: 10.0,
+        words: [
+          { text: 'FOLLOW', s: 8.0, e: 8.45 },
+          { text: 'MR.', s: 8.45, e: 8.75 },
+          { text: 'NUT', s: 8.75, e: 9.1 },
+          { text: 'EXPLAINS!', s: 9.1, e: 10.0 }
+        ]
+      }
+    ];
+
+    const GLYPHS = ['$','#','@','%','!','&','*','?'];
+    function scramble(seed, len) {
+      let out = '';
+      for (let i = 0; i < len; i++) {
+        out += GLYPHS[(seed * 7 + i * 3 + Math.floor(seed / 2)) % GLYPHS.length];
+      }
+      return out;
+    }
+
+    const subBox = document.getElementById('sub-box');
+    const censorBar = document.getElementById('censor-bar');
+    const hl2Span = document.querySelector('#hl-2 span');
+
+    gm.onFrame((t) => {
+      const tick = Math.floor(t * 14);
+      // Scramble comic censor bar & headline censor live
+      censorBar.textContent = scramble(tick, 6);
+      hl2Span.textContent = scramble(tick + 3, 5);
+
+      const page = PAGES.find((p) => t >= p.start && t < p.end) || PAGES[PAGES.length - 1];
+      subBox.innerHTML = page.words.map((w, idx) => {
+        const active = t >= w.s && t < w.e;
+        if (w.censor) {
+          const txt = scramble(tick + idx * 5, w.len || 5);
+          const rot = ((tick + idx) % 2 === 0 ? -3 : 3);
+          return `<span class="sub-word censor" style="transform:rotate(${rot}deg) scale(${active ? 1.12 : 1})">${txt}</span>`;
+        }
+        return `<span class="sub-word${active ? ' active' : ''}">${w.text}</span>`;
+      }).join('');
+    });
+  </script>
+</body>
+</html>

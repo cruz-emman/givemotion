@@ -1,0 +1,799 @@
+<!doctype html>
+<!--
+  DIRECTION — Mr. Nut Explains: Episode 4 ("Reading in the Dark Myth", 50.8s)
+  Voice: ElevenLabs eleven_v4 (XAezqB2SuTKEhjCMe7Oy) + 6 millisecond-synced bleeps (audio/ep04-voice.mp3)
+  SFX: Reusable local library (audio/sfx/slam.wav, pop.wav, whoosh.wav, ding.wav)
+  Layout: 1080x1920 Facebook Reels (safe-zone: top 220px, bottom 380px, sides 60px).
+  Data: pass --data projects/mr-nut-explains/audio/ep04-words.json
+  Special Motion: Mr. Nut paces left <-> right across the bottom while wobbling with his speech,
+                  and the speech bubble tail tracks him live!
+-->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="50.8" data-safe-zone="reels" data-bpm="120">
+<head>
+  <link rel="stylesheet" href="brand/kit.css">
+  <style>
+    .scene {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .cam-wrap {
+      position: absolute;
+      inset: 0;
+    }
+    .sunburst {
+      position: absolute;
+      left: 50%;
+      top: 44%;
+      width: 2400px;
+      height: 2400px;
+      margin: -1200px 0 0 -1200px;
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(91, 140, 255, 0.09) 0deg 10deg,
+        transparent 10deg 20deg
+      );
+      pointer-events: none;
+    }
+
+    /* Top bar (inside Reels safe zone) */
+    .top-bar {
+      position: absolute;
+      top: 226px;
+      left: 64px;
+      right: 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 6;
+    }
+    .brand-pill {
+      padding: 8px 24px;
+      font-size: 28px;
+      background: var(--yellow);
+      transform: rotate(-1deg);
+    }
+    .ep-pill {
+      padding: 8px 20px;
+      font-size: 26px;
+      background: #4f46e5;
+      color: #ffffff;
+      transform: rotate(1deg);
+    }
+
+    /* ======================================================
+       ZONE 1: MAIN EXPLAINER STAGE (top: 294..1060px, h=766px)
+       ====================================================== */
+    .explainer-stage {
+      position: absolute;
+      top: 294px;
+      left: 64px;
+      width: 952px;
+      height: 766px;
+      background: #14192d;
+      border: 6px solid var(--ink);
+      border-radius: 32px;
+      box-shadow: 10px 10px 0 var(--ink);
+      overflow: hidden;
+      z-index: 4;
+    }
+    .stage-panel {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    #panel-1 {
+      opacity: 1;
+      background: #14192d;
+    }
+    .panel-title {
+      position: absolute;
+      top: 22px;
+      left: 28px;
+      right: 28px;
+      text-align: center;
+      font-size: 50px;
+      font-weight: 900;
+      line-height: 1.02;
+      text-transform: uppercase;
+      color: #fff8eb;
+      margin: 0;
+      z-index: 3;
+    }
+    .panel-title em {
+      font-style: normal;
+      color: #ffd166;
+    }
+
+    /* Panel 1: Myth Stamp */
+    .myth-stamp {
+      position: absolute;
+      left: 50%;
+      top: 390px;
+      width: 460px;
+      margin-left: -230px;
+      padding: 14px 22px;
+      border: 10px solid #c92a2a;
+      border-radius: 20px;
+      background: rgba(255, 253, 247, 0.96);
+      color: #c92a2a;
+      font-size: 92px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-align: center;
+      box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.35);
+      transform: rotate(-11deg) scale(2.0);
+      opacity: 0;
+      z-index: 6;
+    }
+
+    /* Panel 2: Dilating Pupil Eyeball */
+    #panel-2 {
+      background: #1b2440;
+    }
+    .damage-pill {
+      position: absolute;
+      left: 50%;
+      bottom: 36px;
+      width: 560px;
+      margin-left: -280px;
+      padding: 14px 24px;
+      border: 6px solid var(--ink);
+      border-radius: 22px;
+      box-shadow: 8px 8px 0 var(--ink);
+      background: #2f9e44;
+      color: #ffffff;
+      font-size: 40px;
+      font-weight: 900;
+      text-align: center;
+      text-transform: uppercase;
+      opacity: 0;
+      z-index: 5;
+    }
+
+    /* Panel 3: Temporary Eye Strain -> 100% Normal */
+    #panel-3 {
+      background: #fffdf7;
+    }
+    #panel-3 .panel-title {
+      color: var(--ink);
+    }
+    #panel-3 .panel-title em {
+      color: #c92a2a;
+    }
+    .strain-pill {
+      position: absolute;
+      left: 50%;
+      bottom: 36px;
+      width: 540px;
+      margin-left: -270px;
+      padding: 14px 24px;
+      border: 6px solid var(--ink);
+      border-radius: 22px;
+      box-shadow: 8px 8px 0 var(--ink);
+      background: #ff6b35;
+      color: #ffffff;
+      font-size: 42px;
+      font-weight: 900;
+      text-align: center;
+      text-transform: uppercase;
+      z-index: 5;
+    }
+
+    /* Panel 4: 20-20-20 Rule Cards */
+    #panel-4 {
+      background: radial-gradient(circle at 50% 45%, #e7f5ff 0%, #fffdf7 72%);
+    }
+    #panel-4 .panel-title {
+      color: var(--ink);
+    }
+    #panel-4 .panel-title em {
+      color: #4f46e5;
+    }
+    .rule-grid {
+      position: absolute;
+      top: 128px;
+      left: 42px;
+      right: 42px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      z-index: 4;
+    }
+    .rule-card {
+      height: 176px;
+      background: var(--surface);
+      border: 6px solid var(--ink);
+      border-radius: 26px;
+      box-shadow: 9px 9px 0 var(--ink);
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      opacity: 0;
+    }
+    .rule-num {
+      width: 132px;
+      height: 120px;
+      border-radius: 20px;
+      border: 5px solid var(--ink);
+      display: grid;
+      place-items: center;
+      font-size: 66px;
+      font-weight: 900;
+      color: var(--ink);
+      flex: 0 0 auto;
+    }
+    .rule-text h3 {
+      margin: 0;
+      font-size: 50px;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1;
+    }
+    .rule-text p {
+      margin: 6px 0 0;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+
+    /* Panel 5: Final CTA */
+    #panel-5 {
+      background: radial-gradient(circle at 50% 45%, #ffd166 0%, #fff8eb 72%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 48px;
+      text-align: center;
+    }
+    .cta-big {
+      font-size: 86px;
+      line-height: 0.96;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--accent);
+      -webkit-text-stroke: 5px var(--ink);
+      paint-order: stroke fill;
+      text-shadow: 7px 7px 0 var(--ink);
+      margin: 0;
+    }
+    .cta-big span {
+      display: block;
+      color: #cca752;
+    }
+    .cta-card {
+      background: var(--surface);
+      border: 6px solid var(--ink);
+      border-radius: 26px;
+      box-shadow: 10px 10px 0 var(--ink);
+      padding: 24px 36px;
+      font-size: 40px;
+      font-weight: 900;
+      color: var(--ink);
+      text-transform: uppercase;
+    }
+    .cta-follow {
+      background: #c92a2a;
+      color: #fff8eb;
+      border: 6px solid var(--ink);
+      border-radius: 999px;
+      box-shadow: 8px 8px 0 var(--ink);
+      padding: 18px 46px;
+      font-size: 46px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    /* ======================================================
+       ZONE 2: SPEECH BUBBLE SUBTITLES (tail tracks Mr. Nut!)
+       ====================================================== */
+    .speech-wrap {
+      position: absolute;
+      top: 1086px;
+      left: 68px;
+      right: 68px;
+      z-index: 7;
+    }
+    .sub-box {
+      position: relative;
+      width: 100%;
+      min-height: 215px;
+      background: var(--surface);
+      border: 6px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 10px 10px 0 var(--ink);
+      padding: 22px 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: center;
+      justify-content: center;
+      gap: 8px 14px;
+      font-size: 50px;
+      line-height: 1.14;
+      font-weight: 900;
+      color: var(--ink);
+      text-transform: uppercase;
+    }
+    .speech-tail {
+      position: absolute;
+      left: 50%;
+      bottom: -22px;
+      width: 40px;
+      height: 40px;
+      margin-left: -20px;
+      background: var(--surface);
+      border-right: 6px solid var(--ink);
+      border-bottom: 6px solid var(--ink);
+      transform: rotate(45deg);
+      z-index: 2;
+    }
+    .sub-word {
+      display: inline-block;
+    }
+    .sub-word.active {
+      color: #d9480f;
+      transform: scale(1.1);
+    }
+    .sub-word.censor {
+      background: #c92a2a;
+      color: #fff3bf;
+      padding: 2px 14px;
+      border: 4px solid var(--ink);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--ink);
+      letter-spacing: 0.05em;
+    }
+
+    /* ======================================================
+       ZONE 3: FULL-WIDTH BOTTOM STAGE SO MR. NUT PACES L <-> R
+       ====================================================== */
+    .nut-stage {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 520px;
+      overflow: hidden;
+      z-index: 8;
+      pointer-events: none;
+    }
+    .nut-mover {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 780px;
+      height: 520px;
+      margin-left: -390px;
+      transform-origin: 50% 100%;
+    }
+    .nut-rig {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-origin: 50% 100%;
+    }
+    .nut-png {
+      position: absolute;
+      left: 50%;
+      top: -28px;
+      width: 770px;
+      height: 770px;
+      margin-left: -385px;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 0 rgba(30, 27, 46, 0.22));
+      opacity: 0;
+    }
+    #nut-anger {
+      opacity: 1;
+    }
+
+    .flash {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 12;
+    }
+  </style>
+</head>
+<body>
+  <!-- AUDIO TRACKS: ElevenLabs v4 (XAezqB2SuTKEhjCMe7Oy) + cached local SFX -->
+  <audio src="audio/ep04-voice.mp3" data-start="0" data-volume="1.0"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="0.08" data-volume="0.55"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="8.12" data-volume="0.65"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="12.0" data-volume="0.5"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="21.68" data-volume="0.55"></audio>
+  <audio src="audio/sfx/whoosh.wav" data-start="23.4" data-volume="0.5"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="27.88" data-volume="0.5"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="31.92" data-volume="0.55"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="34.72" data-volume="0.55"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="38.48" data-volume="0.5"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="39.48" data-volume="0.5"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="40.48" data-volume="0.5"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="43.8" data-volume="0.55"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="49.04" data-volume="0.6"></audio>
+
+  <section class="scene" id="s1">
+    <div class="cam-wrap" id="cam">
+      <div class="sunburst" id="sunburst"></div>
+      <div class="comic-dots"></div>
+      <div class="angry-vignette" id="rage"></div>
+
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="cartoon-badge brand-pill" data-pulse="beat 0.03 0.2" data-check="carry-ok">MR. NUT EXPLAINS</div>
+        <div class="cartoon-badge ep-pill" data-check="carry-ok">MYTH #04</div>
+      </div>
+
+      <!-- ZONE 1: MAIN CARTOON EXPLAINER STAGE -->
+      <div class="explainer-stage" id="stage">
+
+        <!-- PANEL 1 (0.00 - 11.90s): Sweeping Flashlight + Book in Dark -> MYTH! -->
+        <div class="stage-panel" id="panel-1" data-expect="in-by 0.3; hold 10; gone-by 12.2">
+          <h1 class="panel-title">READING IN THE <em>DARK</em> MYTH!</h1>
+
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Twinkling stars in dark bedroom -->
+            <circle cx="150" cy="180" r="6" fill="#ffd166" opacity="0.7"/>
+            <circle cx="800" cy="175" r="8" fill="#ffd166" opacity="0.7"/>
+            <circle cx="720" cy="250" r="5" fill="#fff8eb" opacity="0.6"/>
+
+            <!-- Sweeping Flashlight Cone Beam (pivots from flashlight head) -->
+            <g transform="translate(215, 255)">
+              <g id="flashlight-rig">
+                <polygon points="40,-20 560,-130 560,210 40,42" fill="#ffd166" opacity="0.28"/>
+                <!-- Flashlight body -->
+                <rect x="-95" y="-26" width="120" height="68" rx="14" fill="#ff6b35" stroke="#1e1b2e" stroke-width="7"/>
+                <polygon points="20,-34 56,-46 56,62 20,50" fill="#ffd166" stroke="#1e1b2e" stroke-width="7" stroke-linejoin="round"/>
+              </g>
+            </g>
+
+            <!-- Cartoon Open Book at bottom center -->
+            <g transform="translate(490, 560)">
+              <g id="book-prop">
+                <path d="M-230 -85 Q-115 -115 0 -75 Q115 -115 230 -85 L250 105 Q125 75 0 112 Q-125 75 -250 105 Z" fill="#fff8eb" stroke="#1e1b2e" stroke-width="8" stroke-linejoin="round"/>
+                <line x1="0" y1="-75" x2="0" y2="112" stroke="#1e1b2e" stroke-width="7"/>
+                <!-- Text lines on pages -->
+                <g stroke="#5e5a75" stroke-width="7" stroke-linecap="round">
+                  <line x1="-185" y1="-36" x2="-40" y2="-28"/>
+                  <line x1="-190" y1="0" x2="-40" y2="8"/>
+                  <line x1="-195" y1="36" x2="-55" y2="44"/>
+                  <line x1="40" y1="-28" x2="185" y2="-36"/>
+                  <line x1="40" y1="8" x2="190" y2="0"/>
+                  <line x1="40" y1="44" x2="170" y2="36"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+
+          <div class="myth-stamp" id="myth-stamp" data-check="overlap-ok">MYTH!</div>
+        </div>
+
+        <!-- PANEL 2 (11.90 - 23.35s): Giant Cartoon Eyeball Dilating in Low Light -->
+        <div class="stage-panel" id="panel-2" data-expect="in-by 12.3; hold 9; gone-by 23.6">
+          <h2 class="panel-title">HOW YOUR <em>PUPIL</em> WORKS!</h2>
+
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Incoming light rays -->
+            <g id="light-rays" stroke="#ffd166" stroke-width="7" stroke-linecap="round" opacity="0.75">
+              <line x1="120" y1="210" x2="250" y2="310"/>
+              <line x1="90" y1="385" x2="225" y2="385"/>
+              <line x1="120" y1="560" x2="250" y2="460"/>
+              <line x1="832" y1="210" x2="702" y2="310"/>
+              <line x1="862" y1="385" x2="727" y2="385"/>
+              <line x1="832" y1="560" x2="702" y2="460"/>
+            </g>
+
+            <!-- Giant Cartoon Eyeball -->
+            <g transform="translate(476, 385)">
+              <ellipse cx="0" cy="0" rx="260" ry="185" fill="#ffffff" stroke="#1e1b2e" stroke-width="10"/>
+              <!-- Iris (teal/blue) -->
+              <circle cx="0" cy="0" r="128" fill="#3a86ff" stroke="#1e1b2e" stroke-width="8"/>
+              <!-- Live Dilating Black Pupil -->
+              <circle id="p2-pupil" cx="0" cy="0" r="44" fill="#1e1b2e"/>
+              <!-- Glossy cartoon highlight -->
+              <circle cx="-42" cy="-42" r="24" fill="#ffffff" opacity="0.9"/>
+              <circle cx="34" cy="36" r="12" fill="#ffffff" opacity="0.75"/>
+            </g>
+
+            <text id="pupil-lbl" x="476" y="618" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="38" fill="#ffd166">PUPIL: NORMAL LIGHT</text>
+          </svg>
+
+          <div class="damage-pill" id="damage-pill">0% PERMANENT DAMAGE!</div>
+        </div>
+
+        <!-- PANEL 3 (23.35 - 34.65s): Temporary Eye Strain -> 100% Normal! -->
+        <div class="stage-panel" id="panel-3" data-expect="in-by 23.7; hold 9; gone-by 34.9">
+          <h2 class="panel-title">ONLY <em>EYE STRAIN!</em></h2>
+
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <defs>
+              <clipPath id="eye-clip">
+                <ellipse cx="476" cy="385" rx="255" ry="178"/>
+              </clipPath>
+            </defs>
+
+            <!-- Cartoon Eyeball Base -->
+            <ellipse cx="476" cy="385" rx="255" ry="178" fill="#ffffff" stroke="#1e1b2e" stroke-width="10"/>
+
+            <!-- Red tired squiggly veins (appear during strain, fade on 100% normal!) -->
+            <g id="strain-veins" stroke="#e63946" stroke-width="6" fill="none" stroke-linecap="round" opacity="0">
+              <path d="M240 360 Q280 345 315 370 Q340 385 360 375"/>
+              <path d="M250 420 Q290 435 330 410"/>
+              <path d="M712 355 Q670 340 635 372 Q610 388 590 376"/>
+              <path d="M700 425 Q660 440 620 412"/>
+            </g>
+
+            <!-- Iris & Pupil -->
+            <circle cx="476" cy="385" r="118" fill="#2ec4b6" stroke="#1e1b2e" stroke-width="8"/>
+            <circle cx="476" cy="385" r="56" fill="#1e1b2e"/>
+            <circle cx="440" cy="348" r="22" fill="#ffffff"/>
+
+            <!-- Animated Top Eyelid for slow tired blinking (clipped to eyeball) -->
+            <rect id="eyelid-top" x="210" y="190" width="532" height="0" fill="#ff9f68" stroke="#1e1b2e" stroke-width="8" clip-path="url(#eye-clip)"/>
+            <!-- Outer eye outline on top -->
+            <ellipse cx="476" cy="385" rx="255" ry="178" fill="none" stroke="#1e1b2e" stroke-width="10"/>
+          </svg>
+
+          <div class="strain-pill" id="strain-pill">TEMPORARY TIREDNESS</div>
+        </div>
+
+        <!-- PANEL 4 (34.65 - 43.70s): Real Tip -> 20-20-20 Rule -->
+        <div class="stage-panel" id="panel-4" data-expect="in-by 35.1; hold 7; gone-by 44.0">
+          <h2 class="panel-title">THE <em>20-20-20</em> RULE!</h2>
+          <div class="rule-grid">
+            <div class="rule-card" id="rc-1">
+              <div class="rule-num" style="background:#ffd166">20</div>
+              <div class="rule-text">
+                <h3>EVERY 20 MIN</h3>
+                <p>Take a quick screen break</p>
+              </div>
+            </div>
+            <div class="rule-card" id="rc-2">
+              <div class="rule-num" style="background:#2ec4b6">20</div>
+              <div class="rule-text">
+                <h3>LOOK 20 FEET</h3>
+                <p>Focus on something far away</p>
+              </div>
+            </div>
+            <div class="rule-card" id="rc-3">
+              <div class="rule-num" style="background:#ff9f68">20</div>
+              <div class="rule-text">
+                <h3>FOR 20 SEC</h3>
+                <p>Instant eye muscle reset!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 5 (43.70 - 50.80s): Final CTA -->
+        <div class="stage-panel" id="panel-5" data-expect="in-by 44.1; hold 5">
+          <h2 class="cta-big">MR. NUT<span>EXPLAINS</span></h2>
+          <div class="cta-card">TAG YOUR MOM WHO YELLED!</div>
+          <div class="cta-follow" data-pulse="beat 0.04 0.2">FOLLOW FOR LOUD FACTS</div>
+        </div>
+      </div>
+
+      <!-- ZONE 2: SPEECH BUBBLE SUBTITLES (tail dynamically tracks Mr. Nut!) -->
+      <div class="speech-wrap">
+        <div class="speech-tail" id="speech-tail"></div>
+        <div class="sub-box" id="sub-box" data-check="carry-ok"></div>
+      </div>
+
+      <!-- ZONE 3: MR. NUT PACING LEFT <-> RIGHT AT THE BOTTOM -->
+      <div class="nut-stage">
+        <div class="nut-mover" id="nut-mover">
+          <div class="nut-rig" id="nut-rig">
+            <img class="nut-png" id="nut-anger" src="assets/anger.png" alt="Angry Mr. Nut">
+            <img class="nut-png" id="nut-contempt" src="assets/contempt.png" alt="Contempt Mr. Nut">
+            <img class="nut-png" id="nut-disgusted" src="assets/disgusted.png" alt="Disgusted Mr. Nut">
+            <img class="nut-png" id="nut-surprise" src="assets/surprise.png" alt="Surprise Mr. Nut">
+            <img class="nut-png" id="nut-happiness" src="assets/happiness.png" alt="Happy Mr. Nut">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <script>
+    const tl = gm.timeline('#s1');
+
+    const ALL_NUTS = ['#nut-anger', '#nut-contempt', '#nut-disgusted', '#nut-surprise', '#nut-happiness'];
+    function swapNut(at, showId) {
+      for (const id of ALL_NUTS) tl.set(id, { opacity: id === showId ? 1 : 0 }, at);
+      tl.fromTo('#nut-rig',
+        { scaleX: 1.12, scaleY: 0.9, y: 18 },
+        { scaleX: 1, scaleY: 1, y: 0, duration: 0.34, ease: 'elastic.out(1.1, 0.45)' },
+        at
+      );
+    }
+
+    tl.to('#sunburst', { rotate: 165, duration: 50.8, ease: 'linear' }, 0);
+
+    // =====================================================
+    // PANEL 1 (0.00 - 11.90s): Sweeping Flashlight -> MYTH!
+    // =====================================================
+    tl.fromTo('#book-prop', { y: 40, scale: 0.88 }, { y: 0, scale: 1, duration: 0.4, ease: 'back.out(1.7)' }, 0)
+      .fromTo('#rage', { opacity: 0.72 }, { opacity: 0.16, duration: 0.6 }, 0)
+      // MYTH! stamp slams on "You MOTHER-[BLEEP]!" (8.12s)
+      .fromTo('#myth-stamp', { opacity: 1, scale: 2.0, rotate: -20 }, { scale: 1, rotate: -10, duration: 0.22, ease: 'power3.in' }, 7.9)
+      .fromTo('#flash', { opacity: 0.45 }, { opacity: 0, duration: 0.16 }, 8.12)
+      .fromTo('#rage', { opacity: 0.85 }, { opacity: 0.2, duration: 0.5 }, 8.12)
+      .to('#panel-1', { opacity: 0, duration: 0.2 }, 11.7);
+
+    // =====================================================
+    // PANEL 2 (11.90 - 23.35s): Dilating Pupil -> 0% Damage
+    // =====================================================
+    tl.set('#panel-2', { opacity: 1 }, 11.9)
+      .to('#rage', { opacity: 0, duration: 0.25 }, 11.9)
+      .fromTo('#damage-pill', { y: 60, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.36, ease: 'back.out(1.8)' }, 21.6)
+      .to('#panel-2', { opacity: 0, duration: 0.2 }, 23.15);
+
+    swapNut(12.0, '#nut-contempt');
+
+    // =====================================================
+    // PANEL 3 (23.35 - 34.65s): Temporary Eye Strain -> 100% Normal
+    // =====================================================
+    tl.set('#panel-3', { opacity: 1 }, 23.35)
+      .to('#strain-veins', { opacity: 1, duration: 0.4 }, 26.8)
+      .to('#strain-veins', { opacity: 0, duration: 0.35 }, 31.8)
+      .fromTo('#rage', { opacity: 0.8 }, { opacity: 0.2, duration: 0.5 }, 33.54)
+      .to('#panel-3', { opacity: 0, duration: 0.2 }, 34.45);
+
+    swapNut(23.4, '#nut-disgusted');
+    swapNut(33.3, '#nut-anger');
+
+    // =====================================================
+    // PANEL 4 (34.65 - 43.70s): 20-20-20 Rule
+    // =====================================================
+    tl.set('#panel-4', { opacity: 1 }, 34.65)
+      .to('#rage', { opacity: 0, duration: 0.25 }, 34.65)
+      .fromTo('#rc-1', { x: -130, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: 'back.out(1.6)' }, 38.45)
+      .fromTo('#rc-2', { x: 130, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: 'back.out(1.6)' }, 39.45)
+      .fromTo('#rc-3', { x: -130, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: 'back.out(1.6)' }, 40.45)
+      .to('#panel-4', { opacity: 0, duration: 0.2 }, 43.5);
+
+    swapNut(34.72, '#nut-surprise');
+
+    // =====================================================
+    // PANEL 5 (43.70 - 50.80s): Final CTA
+    // =====================================================
+    tl.set('#panel-5', { opacity: 1 }, 43.7)
+      .fromTo('#panel-5 .cta-big', { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.36, ease: 'back.out(1.8)' }, 43.75)
+      .fromTo('#panel-5 .cta-card', { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: 'back.out(1.6)' }, 44.0)
+      .fromTo('#panel-5 .cta-follow', { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: 'back.out(1.8)' }, 46.8)
+      .fromTo('#rage', { opacity: 0.85 }, { opacity: 0.25, duration: 0.5 }, 49.04);
+
+    swapNut(43.8, '#nut-happiness');
+    swapNut(48.55, '#nut-anger');
+
+    // Camera shakes & comic bursts
+    gm.camera('#cam')
+      .shake(0.08, { amount: 15, duration: 0.3 })
+      .shake(4.48, { amount: 14, duration: 0.26 })
+      .shake(8.12, { amount: 22, duration: 0.38 })
+      .shake(33.54, { amount: 16, duration: 0.26 })
+      .shake(49.04, { amount: 20, duration: 0.34 });
+
+    gm.burst('#s1', { at: 8.12, kind: 'sparks', x: 540, y: 700, count: 48, speed: 1400, spread: 360, colors: ['#c92a2a', '#ffd166', '#4f46e5', '#1e1b2e'] });
+    gm.burst('#s1', { at: 31.92, kind: 'sparks', x: 540, y: 680, count: 36, speed: 1100, spread: 360, colors: ['#2f9e44', '#2ec4b6', '#ffd166'] });
+    gm.burst('#s1', { at: 43.8, kind: 'confetti', x: 540, y: 720, count: 65, speed: 1250, spread: 160, angle: -90, colors: ['#ff6b35', '#2ec4b6', '#ffd166', '#4f46e5', '#ff4d8d'] });
+
+    // =====================================================
+    // LIVE ANIMATIONS + MR. NUT LEFT <-> RIGHT PACING
+    // =====================================================
+    const flashlightRig = document.getElementById('flashlight-rig');
+    const p2Pupil = document.getElementById('p2-pupil');
+    const pupilLbl = document.getElementById('pupil-lbl');
+    const eyelidTop = document.getElementById('eyelid-top');
+    const strainPill = document.getElementById('strain-pill');
+    const subBox = document.getElementById('sub-box');
+    const nutMover = document.getElementById('nut-mover');
+    const speechTail = document.getElementById('speech-tail');
+
+    const ALL_WORDS = (window.gm && gm.data && gm.data.words) ? gm.data.words : [];
+    const PAGES = [];
+    {
+      let cur = [];
+      for (let i = 0; i < ALL_WORDS.length; i++) {
+        const w = ALL_WORDS[i];
+        const prev = ALL_WORDS[i - 1];
+        const gap = prev ? (w.start - prev.end) : 0;
+        const prevEndPunct = prev && /[.!?]$/.test(prev.word);
+        if (cur.length >= 6 || (cur.length >= 3 && (prevEndPunct || gap > 0.45))) {
+          PAGES.push({ start: cur[0].start, end: w.start, words: cur });
+          cur = [];
+        }
+        cur.push(w);
+      }
+      if (cur.length) PAGES.push({ start: cur[0].start, end: 999, words: cur });
+      if (PAGES.length) PAGES[0].start = 0;
+    }
+
+    const GLYPHS = ['$','#','@','%','!','&','*','?'];
+    function scramble(seed, len) {
+      let out = '';
+      for (let i = 0; i < len; i++) {
+        out += GLYPHS[(seed * 7 + i * 3 + Math.floor(seed / 2)) % GLYPHS.length];
+      }
+      return out;
+    }
+
+    gm.onFrame((t) => {
+      const tick = Math.floor(t * 14);
+
+      // Panel 1: Sweeping flashlight beam across the book
+      const sweep = 18 + Math.sin(t * 2.2) * 16;
+      flashlightRig.setAttribute('transform', `rotate(${sweep.toFixed(1)})`);
+
+      // Panel 2: Pupil smoothly dilates wide open in low light (18.0s - 20.8s)
+      const dilate = Math.max(0, Math.min(1, (t - 18.0) / 2.4));
+      const pRadius = 44 + dilate * 48;
+      p2Pupil.setAttribute('r', pRadius.toFixed(1));
+      pupilLbl.textContent = dilate > 0.45 ? 'LOW LIGHT: PUPIL OPENS WIDER!' : 'NORMAL LIGHT: SMALL PUPIL';
+
+      // Panel 3: Slow tired eyelid blink + recovery to 100% NORMAL
+      const blinkPhase = (t - 24.5) % 2.8;
+      let lidH = 0;
+      if (t >= 24.5 && t < 31.8 && blinkPhase > 0 && blinkPhase < 0.45) {
+        lidH = Math.sin((blinkPhase / 0.45) * Math.PI) * 375;
+      } else if (t >= 27.0 && t < 31.8) {
+        lidH = 95; // droopy tired half-lid
+      }
+      eyelidTop.setAttribute('height', String(Math.round(lidH)));
+      if (t >= 31.9) {
+        strainPill.textContent = 'BACK TO 100% NORMAL!';
+        strainPill.style.background = '#2f9e44';
+      } else {
+        strainPill.textContent = 'TEMPORARY EYE STRAIN';
+        strainPill.style.background = '#ff6b35';
+      }
+
+      // MR. NUT LEFT <-> RIGHT PACING + SPEECH-REACTIVE WOBBLE
+      const paceX = Math.sin(t * 0.85) * 215;
+      const paceVel = Math.cos(t * 0.85);
+      const curWord = ALL_WORDS.find((w) => t >= w.start && t <= w.end);
+      const talking = Boolean(curWord);
+      const raging = Boolean(curWord && curWord.censor);
+      const rot = (paceVel * 4.0) + (
+        raging
+          ? Math.sin(t * 42) * 5.0
+          : talking
+            ? Math.sin(t * 9.5) * 3.0
+            : Math.sin(t * 3.0) * 1.4
+      );
+      const bobY = raging
+        ? Math.abs(Math.sin(t * 36)) * -18
+        : talking
+          ? Math.abs(Math.sin(t * 10.5)) * -14
+          : Math.abs(Math.sin(t * 3.4)) * -6;
+      const sx = talking ? 1 + Math.sin(t * 10.5) * 0.03 : 1 + Math.sin(t * 3.4) * 0.014;
+      const sy = talking ? 1 - Math.sin(t * 10.5) * 0.03 : 1 - Math.sin(t * 3.4) * 0.014;
+
+      nutMover.style.transform = `translate3d(${paceX.toFixed(1)}px, ${bobY.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`;
+      const tailOffset = Math.max(-240, Math.min(240, paceX * 0.95));
+      speechTail.style.transform = `translateX(${tailOffset.toFixed(1)}px) rotate(45deg)`;
+
+      // Word-synced speech bubble subtitles
+      if (!PAGES.length) return;
+      const page = PAGES.find((p) => t >= p.start && t < p.end) || PAGES[PAGES.length - 1];
+      subBox.innerHTML = page.words.map((w, idx) => {
+        const active = t >= w.start && t < w.end;
+        if (w.censor) {
+          const txt = scramble(tick + idx * 5, w.len || 6);
+          const r = ((tick + idx) % 2 === 0 ? -3 : 3);
+          return `<span class="sub-word censor" style="transform:rotate(${r}deg) scale(${active ? 1.08 : 1})">${txt}</span>`;
+        }
+        return `<span class="sub-word${active ? ' active' : ''}">${w.word}</span>`;
+      }).join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="1">
+<head>
+  <link rel="stylesheet" href="../brand/kit.css">
+  <style>
+    .scene { position: absolute; inset: 0; overflow: hidden; background: #0f1221; }
+    .bg-photo {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0.42; filter: contrast(1.2) saturate(1.3);
+    }
+    .vignette { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(15, 18, 33, 0.2) 30%, rgba(7, 6, 13, 0.88) 100%); }
+    .grid-safe {
+      position: absolute; top: 400px; left: 44px; right: 44px; height: 1120px;
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    }
+    .top-pill { padding: 12px 34px; font-size: 36px; background: var(--yellow); transform: rotate(-2deg); margin-bottom: 18px; z-index: 4; }
+    .thumb-title {
+      text-align: center; font-size: 124px; line-height: 0.9; font-weight: 900; text-transform: uppercase;
+      color: #ffffff; -webkit-text-stroke: 10px var(--ink); paint-order: stroke fill;
+      text-shadow: 12px 12px 0 var(--ink); margin: 0; transform: rotate(-2deg); z-index: 4;
+    }
+    .thumb-title span { display: block; color: #ff4d6d; font-size: 142px; }
+    .hero-cluster { position: relative; width: 980px; height: 670px; margin-top: -10px; }
+    .clock-badge {
+      position: absolute; right: 24px; top: 68px; width: 355px; padding: 26px 20px;
+      background: #1e1b2e; border: 10px solid #ff4d6d; border-radius: 28px;
+      box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.55); text-align: center;
+      transform: rotate(9deg); z-index: 2;
+    }
+    .clock-badge strong { display: block; font-family: "JetBrains Mono", monospace; font-size: 92px; line-height: 1.02; color: #ff4d6d; }
+    .clock-badge small { font-size: 36px; font-weight: 900; color: #ffd166; letter-spacing: 0.05em; }
+    .nut-crop { position: absolute; left: -30px; bottom: -30px; width: 680px; height: 640px; overflow: hidden; z-index: 3; }
+    .nut-crop img {
+      position: absolute; left: -45px; top: 18px; width: 860px; height: 860px; object-fit: contain;
+      filter: drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.55));
+    }
+    .bottom-cta {
+      position: absolute; bottom: 240px; left: 84px; right: 84px; padding: 20px 30px;
+      background: #ffd166; color: var(--ink); border: 6px solid var(--ink); border-radius: 24px;
+      box-shadow: 0 12px 0 rgba(0, 0, 0, 0.45); text-align: center; font-size: 44px;
+      font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; z-index: 6;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <img class="bg-photo" src="../assets/ep06/brain-glow.jpg" alt="Brain glow">
+    <div class="vignette"></div>
+
+    <div class="grid-safe">
+      <div class="cartoon-badge top-pill">MR. NUT EXPLAINS</div>
+      <h1 class="thumb-title">NO SLEEP<span>48 HOURS!</span></h1>
+
+      <div class="hero-cluster">
+        <div class="clock-badge">
+          <strong>48:00</strong>
+          <small>HRS AWAKE</small>
+        </div>
+        <div class="nut-crop">
+          <img src="../assets/fear.png" alt="Panicked Mr. Nut">
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-cta">HOUR 36 GETS CREEPY...</div>
+  </section>
+</body>
+</html>

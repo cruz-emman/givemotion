@@ -1,0 +1,2072 @@
+{
+  "duration": 119.64,
+  "bleeps": [
+    {
+      "start": 2.72,
+      "end": 3.07
+    },
+    {
+      "start": 11.422,
+      "end": 11.87
+    },
+    {
+      "start": 42.0,
+      "end": 42.19
+    },
+    {
+      "start": 63.184,
+      "end": 63.39
+    },
+    {
+      "start": 118.0,
+      "end": 118.27
+    }
+  ],
+  "words": [
+    {
+      "word": "Did",
+      "start": 0.137,
+      "end": 0.16,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 0.24,
+      "end": 0.32,
+      "censor": false
+    },
+    {
+      "word": "electric",
+      "start": 0.52,
+      "end": 0.72,
+      "censor": false
+    },
+    {
+      "word": "bill",
+      "start": 0.8,
+      "end": 0.96,
+      "censor": false
+    },
+    {
+      "word": "just",
+      "start": 1.04,
+      "end": 1.2,
+      "censor": false
+    },
+    {
+      "word": "jump",
+      "start": 1.32,
+      "end": 1.44,
+      "censor": false
+    },
+    {
+      "word": "$50",
+      "start": 1.52,
+      "end": 2.08,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 2.16,
+      "end": 2.4,
+      "censor": false
+    },
+    {
+      "word": "NO",
+      "start": 2.52,
+      "end": 2.64,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 2.72,
+      "end": 3.04,
+      "censor": true,
+      "len": 7
+    },
+    {
+      "word": "reason?!",
+      "start": 3.12,
+      "end": 3.92,
+      "censor": false
+    },
+    {
+      "word": "You",
+      "start": 3.96,
+      "end": 4.0,
+      "censor": false
+    },
+    {
+      "word": "didn't",
+      "start": 4.08,
+      "end": 4.24,
+      "censor": false
+    },
+    {
+      "word": "leave",
+      "start": 4.32,
+      "end": 4.4,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 4.48,
+      "end": 4.56,
+      "censor": false
+    },
+    {
+      "word": "bathroom",
+      "start": 4.693,
+      "end": 4.96,
+      "censor": false
+    },
+    {
+      "word": "light",
+      "start": 5.04,
+      "end": 5.2,
+      "censor": false
+    },
+    {
+      "word": "on",
+      "start": 5.28,
+      "end": 5.68,
+      "censor": false
+    },
+    {
+      "word": "an",
+      "start": 5.76,
+      "end": 5.92,
+      "censor": false
+    },
+    {
+      "word": "AI",
+      "start": 5.96,
+      "end": 6.32,
+      "censor": false
+    },
+    {
+      "word": "data",
+      "start": 6.44,
+      "end": 6.56,
+      "censor": false
+    },
+    {
+      "word": "center",
+      "start": 6.64,
+      "end": 6.88,
+      "censor": false
+    },
+    {
+      "word": "3",
+      "start": 7.0,
+      "end": 7.12,
+      "censor": false
+    },
+    {
+      "word": "towns",
+      "start": 7.2,
+      "end": 7.44,
+      "censor": false
+    },
+    {
+      "word": "over",
+      "start": 7.52,
+      "end": 7.68,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 7.8,
+      "end": 7.92,
+      "censor": false
+    },
+    {
+      "word": "literally",
+      "start": 8.0,
+      "end": 8.48,
+      "censor": false
+    },
+    {
+      "word": "drinking",
+      "start": 8.52,
+      "end": 8.8,
+      "censor": false
+    },
+    {
+      "word": "America's",
+      "start": 9.0,
+      "end": 9.36,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 9.48,
+      "end": 9.6,
+      "censor": false
+    },
+    {
+      "word": "grid",
+      "start": 9.68,
+      "end": 9.92,
+      "censor": false
+    },
+    {
+      "word": "dry!",
+      "start": 10.0,
+      "end": 10.72,
+      "censor": false
+    },
+    {
+      "word": "You",
+      "start": 10.8,
+      "end": 11.04,
+      "censor": false
+    },
+    {
+      "word": "MOTHER-",
+      "start": 11.12,
+      "end": 11.422,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 11.422,
+      "end": 11.84,
+      "censor": true,
+      "len": 6
+    },
+    {
+      "word": "sit",
+      "start": 11.92,
+      "end": 12.16,
+      "censor": false
+    },
+    {
+      "word": "down!",
+      "start": 12.32,
+      "end": 12.72,
+      "censor": false
+    },
+    {
+      "word": "Because",
+      "start": 12.88,
+      "end": 13.04,
+      "censor": false
+    },
+    {
+      "word": "nobody",
+      "start": 13.12,
+      "end": 13.44,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 13.48,
+      "end": 13.52,
+      "censor": false
+    },
+    {
+      "word": "explaining",
+      "start": 13.6,
+      "end": 14.0,
+      "censor": false
+    },
+    {
+      "word": "why",
+      "start": 14.08,
+      "end": 14.16,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 14.24,
+      "end": 14.32,
+      "censor": false
+    },
+    {
+      "word": "2026",
+      "start": 14.4,
+      "end": 15.04,
+      "censor": false
+    },
+    {
+      "word": "utility",
+      "start": 15.12,
+      "end": 15.52,
+      "censor": false
+    },
+    {
+      "word": "bill",
+      "start": 15.6,
+      "end": 15.76,
+      "censor": false
+    },
+    {
+      "word": "looks",
+      "start": 15.84,
+      "end": 15.92,
+      "censor": false
+    },
+    {
+      "word": "like",
+      "start": 16.0,
+      "end": 16.08,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 16.16,
+      "end": 16.24,
+      "censor": false
+    },
+    {
+      "word": "second",
+      "start": 16.32,
+      "end": 16.56,
+      "censor": false
+    },
+    {
+      "word": "rent",
+      "start": 16.64,
+      "end": 16.88,
+      "censor": false
+    },
+    {
+      "word": "payment!",
+      "start": 17.08,
+      "end": 17.52,
+      "censor": false
+    },
+    {
+      "word": "Let's",
+      "start": 17.897,
+      "end": 18.0,
+      "censor": false
+    },
+    {
+      "word": "break",
+      "start": 18.08,
+      "end": 18.16,
+      "censor": false
+    },
+    {
+      "word": "down",
+      "start": 18.24,
+      "end": 18.32,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 18.4,
+      "end": 18.44,
+      "censor": false
+    },
+    {
+      "word": "math.",
+      "start": 18.48,
+      "end": 19.2,
+      "censor": false
+    },
+    {
+      "word": "Every",
+      "start": 19.32,
+      "end": 19.44,
+      "censor": false
+    },
+    {
+      "word": "time",
+      "start": 19.56,
+      "end": 19.68,
+      "censor": false
+    },
+    {
+      "word": "somebody",
+      "start": 19.76,
+      "end": 20.08,
+      "censor": false
+    },
+    {
+      "word": "asks",
+      "start": 20.16,
+      "end": 20.48,
+      "censor": false
+    },
+    {
+      "word": "AI",
+      "start": 20.56,
+      "end": 20.88,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 20.96,
+      "end": 21.04,
+      "censor": false
+    },
+    {
+      "word": "write",
+      "start": 21.12,
+      "end": 21.2,
+      "censor": false
+    },
+    {
+      "word": "an",
+      "start": 21.28,
+      "end": 21.44,
+      "censor": false
+    },
+    {
+      "word": "email",
+      "start": 21.68,
+      "end": 21.92,
+      "censor": false
+    },
+    {
+      "word": "or",
+      "start": 22.04,
+      "end": 22.16,
+      "censor": false
+    },
+    {
+      "word": "generate",
+      "start": 22.36,
+      "end": 22.56,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 22.64,
+      "end": 22.72,
+      "censor": false
+    },
+    {
+      "word": "silly",
+      "start": 22.76,
+      "end": 23.04,
+      "censor": false
+    },
+    {
+      "word": "cat",
+      "start": 23.16,
+      "end": 23.28,
+      "censor": false
+    },
+    {
+      "word": "video,",
+      "start": 23.36,
+      "end": 23.92,
+      "censor": false
+    },
+    {
+      "word": "it",
+      "start": 24.0,
+      "end": 24.08,
+      "censor": false
+    },
+    {
+      "word": "uses",
+      "start": 24.16,
+      "end": 24.4,
+      "censor": false
+    },
+    {
+      "word": "up",
+      "start": 24.48,
+      "end": 24.56,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 24.64,
+      "end": 24.72,
+      "censor": false
+    },
+    {
+      "word": "10X",
+      "start": 24.8,
+      "end": 25.44,
+      "censor": false
+    },
+    {
+      "word": "more",
+      "start": 25.52,
+      "end": 25.6,
+      "censor": false
+    },
+    {
+      "word": "electricity",
+      "start": 25.84,
+      "end": 26.24,
+      "censor": false
+    },
+    {
+      "word": "than",
+      "start": 26.32,
+      "end": 26.4,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 26.48,
+      "end": 26.56,
+      "censor": false
+    },
+    {
+      "word": "normal",
+      "start": 26.72,
+      "end": 26.88,
+      "censor": false
+    },
+    {
+      "word": "Google",
+      "start": 26.96,
+      "end": 27.28,
+      "censor": false
+    },
+    {
+      "word": "search!",
+      "start": 27.36,
+      "end": 28.08,
+      "censor": false
+    },
+    {
+      "word": "Now",
+      "start": 28.16,
+      "end": 28.24,
+      "censor": false
+    },
+    {
+      "word": "multiply",
+      "start": 28.32,
+      "end": 28.72,
+      "censor": false
+    },
+    {
+      "word": "that",
+      "start": 28.8,
+      "end": 28.96,
+      "censor": false
+    },
+    {
+      "word": "by",
+      "start": 29.08,
+      "end": 29.2,
+      "censor": false
+    },
+    {
+      "word": "hundreds",
+      "start": 29.28,
+      "end": 29.6,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 29.68,
+      "end": 29.76,
+      "censor": false
+    },
+    {
+      "word": "millions",
+      "start": 29.92,
+      "end": 30.24,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 30.32,
+      "end": 30.4,
+      "censor": false
+    },
+    {
+      "word": "people",
+      "start": 30.48,
+      "end": 30.8,
+      "censor": false
+    },
+    {
+      "word": "every",
+      "start": 30.88,
+      "end": 31.2,
+      "censor": false
+    },
+    {
+      "word": "single",
+      "start": 31.36,
+      "end": 31.6,
+      "censor": false
+    },
+    {
+      "word": "day.",
+      "start": 31.68,
+      "end": 32.32,
+      "censor": false
+    },
+    {
+      "word": "A",
+      "start": 32.44,
+      "end": 32.56,
+      "censor": false
+    },
+    {
+      "word": "single",
+      "start": 32.72,
+      "end": 32.88,
+      "censor": false
+    },
+    {
+      "word": "giant",
+      "start": 33.04,
+      "end": 33.36,
+      "censor": false
+    },
+    {
+      "word": "AI",
+      "start": 33.52,
+      "end": 33.76,
+      "censor": false
+    },
+    {
+      "word": "data",
+      "start": 33.84,
+      "end": 34.08,
+      "censor": false
+    },
+    {
+      "word": "center",
+      "start": 34.16,
+      "end": 34.32,
+      "censor": false
+    },
+    {
+      "word": "gulps",
+      "start": 34.48,
+      "end": 34.72,
+      "censor": false
+    },
+    {
+      "word": "as",
+      "start": 34.8,
+      "end": 34.88,
+      "censor": false
+    },
+    {
+      "word": "much",
+      "start": 34.96,
+      "end": 35.04,
+      "censor": false
+    },
+    {
+      "word": "electricity",
+      "start": 35.28,
+      "end": 35.68,
+      "censor": false
+    },
+    {
+      "word": "as",
+      "start": 35.8,
+      "end": 35.92,
+      "censor": false
+    },
+    {
+      "word": "100,000",
+      "start": 36.0,
+      "end": 37.04,
+      "censor": false
+    },
+    {
+      "word": "American",
+      "start": 37.12,
+      "end": 37.52,
+      "censor": false
+    },
+    {
+      "word": "homes",
+      "start": 37.6,
+      "end": 37.92,
+      "censor": false
+    },
+    {
+      "word": "running",
+      "start": 38.16,
+      "end": 38.4,
+      "censor": false
+    },
+    {
+      "word": "24",
+      "start": 38.48,
+      "end": 38.88,
+      "censor": false
+    },
+    {
+      "word": "hours",
+      "start": 38.96,
+      "end": 39.2,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 39.24,
+      "end": 39.28,
+      "censor": false
+    },
+    {
+      "word": "day,",
+      "start": 39.36,
+      "end": 39.76,
+      "censor": false
+    },
+    {
+      "word": "7",
+      "start": 39.88,
+      "end": 40.0,
+      "censor": false
+    },
+    {
+      "word": "days",
+      "start": 40.08,
+      "end": 40.24,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 40.32,
+      "end": 40.36,
+      "censor": false
+    },
+    {
+      "word": "week!",
+      "start": 40.4,
+      "end": 40.92,
+      "censor": false
+    },
+    {
+      "word": "Here",
+      "start": 41.28,
+      "end": 41.52,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 41.6,
+      "end": 41.68,
+      "censor": false
+    },
+    {
+      "word": "where",
+      "start": 41.76,
+      "end": 41.92,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 42.0,
+      "end": 42.16,
+      "censor": true,
+      "len": 4
+    },
+    {
+      "word": "gets",
+      "start": 42.24,
+      "end": 42.4,
+      "censor": false
+    },
+    {
+      "word": "ugly.",
+      "start": 42.56,
+      "end": 43.2,
+      "censor": false
+    },
+    {
+      "word": "Most",
+      "start": 43.28,
+      "end": 43.44,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 43.52,
+      "end": 43.56,
+      "censor": false
+    },
+    {
+      "word": "America's",
+      "start": 43.6,
+      "end": 44.08,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 44.16,
+      "end": 44.4,
+      "censor": false
+    },
+    {
+      "word": "grid",
+      "start": 44.48,
+      "end": 44.64,
+      "censor": false
+    },
+    {
+      "word": "was",
+      "start": 44.76,
+      "end": 44.88,
+      "censor": false
+    },
+    {
+      "word": "built",
+      "start": 44.96,
+      "end": 45.04,
+      "censor": false
+    },
+    {
+      "word": "back",
+      "start": 45.12,
+      "end": 45.28,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 45.32,
+      "end": 45.36,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 45.4,
+      "end": 45.44,
+      "censor": false
+    },
+    {
+      "word": "1970s!",
+      "start": 45.52,
+      "end": 46.76,
+      "censor": false
+    },
+    {
+      "word": "Our",
+      "start": 46.88,
+      "end": 47.04,
+      "censor": false
+    },
+    {
+      "word": "transformers,",
+      "start": 47.12,
+      "end": 47.92,
+      "censor": false
+    },
+    {
+      "word": "substations,",
+      "start": 48.0,
+      "end": 48.64,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 48.68,
+      "end": 48.72,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 48.8,
+      "end": 49.04,
+      "censor": false
+    },
+    {
+      "word": "lines",
+      "start": 49.12,
+      "end": 49.36,
+      "censor": false
+    },
+    {
+      "word": "are",
+      "start": 49.44,
+      "end": 49.52,
+      "censor": false
+    },
+    {
+      "word": "literally",
+      "start": 49.6,
+      "end": 50.0,
+      "censor": false
+    },
+    {
+      "word": "aging",
+      "start": 50.08,
+      "end": 50.48,
+      "censor": false
+    },
+    {
+      "word": "dinosaurs",
+      "start": 50.56,
+      "end": 51.2,
+      "censor": false
+    },
+    {
+      "word": "trying",
+      "start": 51.32,
+      "end": 51.44,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 51.52,
+      "end": 51.6,
+      "censor": false
+    },
+    {
+      "word": "feed",
+      "start": 51.72,
+      "end": 51.84,
+      "censor": false
+    },
+    {
+      "word": "Godzilla!",
+      "start": 52.0,
+      "end": 52.8,
+      "censor": false
+    },
+    {
+      "word": "And",
+      "start": 52.84,
+      "end": 52.88,
+      "censor": false
+    },
+    {
+      "word": "when",
+      "start": 52.96,
+      "end": 53.04,
+      "censor": false
+    },
+    {
+      "word": "utility",
+      "start": 53.28,
+      "end": 53.52,
+      "censor": false
+    },
+    {
+      "word": "companies",
+      "start": 53.6,
+      "end": 53.92,
+      "censor": false
+    },
+    {
+      "word": "have",
+      "start": 54.0,
+      "end": 54.08,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 54.16,
+      "end": 54.24,
+      "censor": false
+    },
+    {
+      "word": "spend",
+      "start": 54.28,
+      "end": 54.48,
+      "censor": false
+    },
+    {
+      "word": "billions",
+      "start": 54.64,
+      "end": 55.04,
+      "censor": false
+    },
+    {
+      "word": "upgrading",
+      "start": 55.2,
+      "end": 55.6,
+      "censor": false
+    },
+    {
+      "word": "those",
+      "start": 55.68,
+      "end": 55.76,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 55.84,
+      "end": 56.08,
+      "censor": false
+    },
+    {
+      "word": "lines",
+      "start": 56.16,
+      "end": 56.4,
+      "censor": false
+    },
+    {
+      "word": "so",
+      "start": 56.48,
+      "end": 56.56,
+      "censor": false
+    },
+    {
+      "word": "Big",
+      "start": 56.72,
+      "end": 56.8,
+      "censor": false
+    },
+    {
+      "word": "Tech",
+      "start": 56.96,
+      "end": 57.12,
+      "censor": false
+    },
+    {
+      "word": "can",
+      "start": 57.2,
+      "end": 57.28,
+      "censor": false
+    },
+    {
+      "word": "plug",
+      "start": 57.36,
+      "end": 57.52,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 57.6,
+      "end": 57.76,
+      "censor": false
+    },
+    {
+      "word": "massive",
+      "start": 57.88,
+      "end": 58.08,
+      "censor": false
+    },
+    {
+      "word": "server",
+      "start": 58.24,
+      "end": 58.48,
+      "censor": false
+    },
+    {
+      "word": "farms",
+      "start": 58.56,
+      "end": 58.88,
+      "censor": false
+    },
+    {
+      "word": "guess",
+      "start": 59.2,
+      "end": 59.36,
+      "censor": false
+    },
+    {
+      "word": "whose",
+      "start": 59.44,
+      "end": 59.52,
+      "censor": false
+    },
+    {
+      "word": "monthly",
+      "start": 59.6,
+      "end": 59.84,
+      "censor": false
+    },
+    {
+      "word": "electric",
+      "start": 59.92,
+      "end": 60.32,
+      "censor": false
+    },
+    {
+      "word": "bill",
+      "start": 60.4,
+      "end": 60.48,
+      "censor": false
+    },
+    {
+      "word": "gets",
+      "start": 60.56,
+      "end": 60.72,
+      "censor": false
+    },
+    {
+      "word": "hiked",
+      "start": 60.8,
+      "end": 60.96,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 61.04,
+      "end": 61.12,
+      "censor": false
+    },
+    {
+      "word": "help",
+      "start": 61.2,
+      "end": 61.28,
+      "censor": false
+    },
+    {
+      "word": "pay",
+      "start": 61.36,
+      "end": 61.52,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 61.6,
+      "end": 61.76,
+      "censor": false
+    },
+    {
+      "word": "it?!",
+      "start": 61.84,
+      "end": 62.24,
+      "censor": false
+    },
+    {
+      "word": "YOURS,",
+      "start": 62.32,
+      "end": 62.68,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 62.72,
+      "end": 62.96,
+      "censor": false
+    },
+    {
+      "word": "DUMB-",
+      "start": 63.04,
+      "end": 63.184,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 63.184,
+      "end": 63.36,
+      "censor": true,
+      "len": 5
+    },
+    {
+      "word": "walnut!",
+      "start": 63.44,
+      "end": 64.04,
+      "censor": false
+    },
+    {
+      "word": "WAIT",
+      "start": 64.32,
+      "end": 64.48,
+      "censor": false
+    },
+    {
+      "word": "A",
+      "start": 64.56,
+      "end": 64.6,
+      "censor": false
+    },
+    {
+      "word": "SECOND",
+      "start": 64.64,
+      "end": 64.96,
+      "censor": false
+    },
+    {
+      "word": "it",
+      "start": 65.067,
+      "end": 65.28,
+      "censor": false
+    },
+    {
+      "word": "gets",
+      "start": 65.4,
+      "end": 65.52,
+      "censor": false
+    },
+    {
+      "word": "crazier!",
+      "start": 65.6,
+      "end": 66.4,
+      "censor": false
+    },
+    {
+      "word": "In",
+      "start": 66.48,
+      "end": 66.56,
+      "censor": false
+    },
+    {
+      "word": "December",
+      "start": 66.76,
+      "end": 66.96,
+      "censor": false
+    },
+    {
+      "word": "2026,",
+      "start": 67.04,
+      "end": 68.08,
+      "censor": false
+    },
+    {
+      "word": "Congress",
+      "start": 68.16,
+      "end": 68.56,
+      "censor": false
+    },
+    {
+      "word": "passed",
+      "start": 68.68,
+      "end": 68.8,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 68.88,
+      "end": 69.04,
+      "censor": false
+    },
+    {
+      "word": "massive",
+      "start": 69.12,
+      "end": 69.52,
+      "censor": false
+    },
+    {
+      "word": "federal",
+      "start": 69.56,
+      "end": 69.84,
+      "censor": false
+    },
+    {
+      "word": "permitting",
+      "start": 69.92,
+      "end": 70.32,
+      "censor": false
+    },
+    {
+      "word": "overhaul",
+      "start": 70.44,
+      "end": 70.8,
+      "censor": false
+    },
+    {
+      "word": "just",
+      "start": 70.88,
+      "end": 71.04,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 71.16,
+      "end": 71.28,
+      "censor": false
+    },
+    {
+      "word": "fast-track",
+      "start": 71.4,
+      "end": 71.84,
+      "censor": false
+    },
+    {
+      "word": "new",
+      "start": 71.92,
+      "end": 72.08,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 72.24,
+      "end": 72.4,
+      "censor": false
+    },
+    {
+      "word": "lines",
+      "start": 72.52,
+      "end": 72.64,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 72.72,
+      "end": 72.8,
+      "censor": false
+    },
+    {
+      "word": "energy",
+      "start": 72.88,
+      "end": 73.2,
+      "censor": false
+    },
+    {
+      "word": "plants",
+      "start": 73.32,
+      "end": 73.44,
+      "censor": false
+    },
+    {
+      "word": "across",
+      "start": 73.52,
+      "end": 73.76,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 73.84,
+      "end": 73.92,
+      "censor": false
+    },
+    {
+      "word": "country!",
+      "start": 74.12,
+      "end": 74.72,
+      "censor": false
+    },
+    {
+      "word": "Supporters",
+      "start": 74.92,
+      "end": 75.28,
+      "censor": false
+    },
+    {
+      "word": "say",
+      "start": 75.36,
+      "end": 75.44,
+      "censor": false
+    },
+    {
+      "word": "it",
+      "start": 75.52,
+      "end": 75.6,
+      "censor": false
+    },
+    {
+      "word": "unlocks",
+      "start": 75.68,
+      "end": 76.08,
+      "censor": false
+    },
+    {
+      "word": "huge",
+      "start": 76.24,
+      "end": 76.4,
+      "censor": false
+    },
+    {
+      "word": "solar",
+      "start": 76.48,
+      "end": 76.8,
+      "censor": false
+    },
+    {
+      "word": "farms",
+      "start": 76.88,
+      "end": 77.12,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 77.2,
+      "end": 77.28,
+      "censor": false
+    },
+    {
+      "word": "grid",
+      "start": 77.36,
+      "end": 77.52,
+      "censor": false
+    },
+    {
+      "word": "upgrades",
+      "start": 77.6,
+      "end": 78.0,
+      "censor": false
+    },
+    {
+      "word": "fast.",
+      "start": 78.08,
+      "end": 78.72,
+      "censor": false
+    },
+    {
+      "word": "Critics",
+      "start": 78.8,
+      "end": 79.12,
+      "censor": false
+    },
+    {
+      "word": "say",
+      "start": 79.2,
+      "end": 79.28,
+      "censor": false
+    },
+    {
+      "word": "it",
+      "start": 79.36,
+      "end": 79.52,
+      "censor": false
+    },
+    {
+      "word": "rushes",
+      "start": 79.6,
+      "end": 79.84,
+      "censor": false
+    },
+    {
+      "word": "fossil",
+      "start": 79.92,
+      "end": 80.24,
+      "censor": false
+    },
+    {
+      "word": "fuel",
+      "start": 80.32,
+      "end": 80.48,
+      "censor": false
+    },
+    {
+      "word": "pipelines",
+      "start": 80.56,
+      "end": 81.12,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 81.2,
+      "end": 81.28,
+      "censor": false
+    },
+    {
+      "word": "weakens",
+      "start": 81.36,
+      "end": 81.6,
+      "censor": false
+    },
+    {
+      "word": "environmental",
+      "start": 81.88,
+      "end": 82.32,
+      "censor": false
+    },
+    {
+      "word": "checks.",
+      "start": 82.48,
+      "end": 83.04,
+      "censor": false
+    },
+    {
+      "word": "Either",
+      "start": 83.16,
+      "end": 83.28,
+      "censor": false
+    },
+    {
+      "word": "way,",
+      "start": 83.4,
+      "end": 83.76,
+      "censor": false
+    },
+    {
+      "word": "America",
+      "start": 83.84,
+      "end": 84.24,
+      "censor": false
+    },
+    {
+      "word": "needs",
+      "start": 84.36,
+      "end": 84.48,
+      "censor": false
+    },
+    {
+      "word": "WAY",
+      "start": 84.72,
+      "end": 84.96,
+      "censor": false
+    },
+    {
+      "word": "more",
+      "start": 85.04,
+      "end": 85.12,
+      "censor": false
+    },
+    {
+      "word": "electricity",
+      "start": 85.36,
+      "end": 85.76,
+      "censor": false
+    },
+    {
+      "word": "by",
+      "start": 85.84,
+      "end": 85.92,
+      "censor": false
+    },
+    {
+      "word": "2030",
+      "start": 86.0,
+      "end": 86.64,
+      "censor": false
+    },
+    {
+      "word": "fast!",
+      "start": 87.04,
+      "end": 87.92,
+      "censor": false
+    },
+    {
+      "word": "So",
+      "start": 88.206,
+      "end": 88.24,
+      "censor": false
+    },
+    {
+      "word": "while",
+      "start": 88.48,
+      "end": 88.64,
+      "censor": false
+    },
+    {
+      "word": "billionaires",
+      "start": 88.72,
+      "end": 89.28,
+      "censor": false
+    },
+    {
+      "word": "fight",
+      "start": 89.36,
+      "end": 89.52,
+      "censor": false
+    },
+    {
+      "word": "over",
+      "start": 89.6,
+      "end": 89.68,
+      "censor": false
+    },
+    {
+      "word": "gigawatts,",
+      "start": 89.84,
+      "end": 90.64,
+      "censor": false
+    },
+    {
+      "word": "what",
+      "start": 90.72,
+      "end": 90.8,
+      "censor": false
+    },
+    {
+      "word": "can",
+      "start": 90.92,
+      "end": 91.04,
+      "censor": false
+    },
+    {
+      "word": "YOU",
+      "start": 91.12,
+      "end": 91.28,
+      "censor": false
+    },
+    {
+      "word": "actually",
+      "start": 91.48,
+      "end": 91.68,
+      "censor": false
+    },
+    {
+      "word": "do",
+      "start": 91.76,
+      "end": 91.92,
+      "censor": false
+    },
+    {
+      "word": "right",
+      "start": 92.0,
+      "end": 92.24,
+      "censor": false
+    },
+    {
+      "word": "now",
+      "start": 92.36,
+      "end": 92.48,
+      "censor": false
+    },
+    {
+      "word": "so",
+      "start": 92.56,
+      "end": 92.64,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 92.72,
+      "end": 92.88,
+      "censor": false
+    },
+    {
+      "word": "bill",
+      "start": 92.96,
+      "end": 93.04,
+      "censor": false
+    },
+    {
+      "word": "doesn't",
+      "start": 93.12,
+      "end": 93.36,
+      "censor": false
+    },
+    {
+      "word": "wreck",
+      "start": 93.4,
+      "end": 93.6,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 93.68,
+      "end": 93.76,
+      "censor": false
+    },
+    {
+      "word": "wallet?",
+      "start": 93.92,
+      "end": 94.56,
+      "censor": false
+    },
+    {
+      "word": "1:",
+      "start": 94.72,
+      "end": 95.2,
+      "censor": false
+    },
+    {
+      "word": "run",
+      "start": 95.28,
+      "end": 95.36,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 95.44,
+      "end": 95.52,
+      "censor": false
+    },
+    {
+      "word": "dishwasher",
+      "start": 95.64,
+      "end": 96.08,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 96.12,
+      "end": 96.16,
+      "censor": false
+    },
+    {
+      "word": "laundry",
+      "start": 96.24,
+      "end": 96.56,
+      "censor": false
+    },
+    {
+      "word": "during",
+      "start": 96.64,
+      "end": 96.88,
+      "censor": false
+    },
+    {
+      "word": "off-peak",
+      "start": 97.04,
+      "end": 97.44,
+      "censor": false
+    },
+    {
+      "word": "night",
+      "start": 97.52,
+      "end": 97.68,
+      "censor": false
+    },
+    {
+      "word": "hours",
+      "start": 97.84,
+      "end": 98.0,
+      "censor": false
+    },
+    {
+      "word": "when",
+      "start": 98.08,
+      "end": 98.16,
+      "censor": false
+    },
+    {
+      "word": "power",
+      "start": 98.24,
+      "end": 98.48,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 98.56,
+      "end": 98.64,
+      "censor": false
+    },
+    {
+      "word": "cheaper!",
+      "start": 98.72,
+      "end": 99.52,
+      "censor": false
+    },
+    {
+      "word": "2:",
+      "start": 99.64,
+      "end": 100.16,
+      "censor": false
+    },
+    {
+      "word": "check",
+      "start": 100.24,
+      "end": 100.32,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 100.4,
+      "end": 100.48,
+      "censor": false
+    },
+    {
+      "word": "utility",
+      "start": 100.56,
+      "end": 100.88,
+      "censor": false
+    },
+    {
+      "word": "company's",
+      "start": 100.96,
+      "end": 101.36,
+      "censor": false
+    },
+    {
+      "word": "website",
+      "start": 101.44,
+      "end": 101.84,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 101.92,
+      "end": 102.0,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 102.04,
+      "end": 102.08,
+      "censor": false
+    },
+    {
+      "word": "time-of-use",
+      "start": 102.16,
+      "end": 102.8,
+      "censor": false
+    },
+    {
+      "word": "rate",
+      "start": 102.88,
+      "end": 103.04,
+      "censor": false
+    },
+    {
+      "word": "plan",
+      "start": 103.12,
+      "end": 103.36,
+      "censor": false
+    },
+    {
+      "word": "most",
+      "start": 103.68,
+      "end": 103.84,
+      "censor": false
+    },
+    {
+      "word": "people",
+      "start": 103.92,
+      "end": 104.08,
+      "censor": false
+    },
+    {
+      "word": "never",
+      "start": 104.16,
+      "end": 104.32,
+      "censor": false
+    },
+    {
+      "word": "even",
+      "start": 104.4,
+      "end": 104.56,
+      "censor": false
+    },
+    {
+      "word": "look!",
+      "start": 104.64,
+      "end": 105.36,
+      "censor": false
+    },
+    {
+      "word": "3:",
+      "start": 105.52,
+      "end": 106.08,
+      "censor": false
+    },
+    {
+      "word": "drop",
+      "start": 106.2,
+      "end": 106.32,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 106.4,
+      "end": 106.48,
+      "censor": false
+    },
+    {
+      "word": "smart",
+      "start": 106.64,
+      "end": 106.8,
+      "censor": false
+    },
+    {
+      "word": "thermostat",
+      "start": 106.88,
+      "end": 107.36,
+      "censor": false
+    },
+    {
+      "word": "by",
+      "start": 107.48,
+      "end": 107.6,
+      "censor": false
+    },
+    {
+      "word": "2",
+      "start": 107.68,
+      "end": 107.76,
+      "censor": false
+    },
+    {
+      "word": "degrees",
+      "start": 107.84,
+      "end": 108.24,
+      "censor": false
+    },
+    {
+      "word": "when",
+      "start": 108.32,
+      "end": 108.4,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 108.44,
+      "end": 108.48,
+      "censor": false
+    },
+    {
+      "word": "leave",
+      "start": 108.56,
+      "end": 108.64,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 108.68,
+      "end": 108.72,
+      "censor": false
+    },
+    {
+      "word": "house!",
+      "start": 108.8,
+      "end": 109.32,
+      "censor": false
+    },
+    {
+      "word": "Comment",
+      "start": 110.32,
+      "end": 110.56,
+      "censor": false
+    },
+    {
+      "word": "how",
+      "start": 110.64,
+      "end": 110.72,
+      "censor": false
+    },
+    {
+      "word": "much",
+      "start": 110.8,
+      "end": 110.88,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 111.04,
+      "end": 111.2,
+      "censor": false
+    },
+    {
+      "word": "electric",
+      "start": 111.4,
+      "end": 111.6,
+      "censor": false
+    },
+    {
+      "word": "bill",
+      "start": 111.68,
+      "end": 111.76,
+      "censor": false
+    },
+    {
+      "word": "jumped",
+      "start": 111.84,
+      "end": 112.08,
+      "censor": false
+    },
+    {
+      "word": "this",
+      "start": 112.16,
+      "end": 112.24,
+      "censor": false
+    },
+    {
+      "word": "year",
+      "start": 112.32,
+      "end": 112.48,
+      "censor": false
+    },
+    {
+      "word": "tag",
+      "start": 112.8,
+      "end": 112.96,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 113.04,
+      "end": 113.12,
+      "censor": false
+    },
+    {
+      "word": "roommate",
+      "start": 113.2,
+      "end": 113.52,
+      "censor": false
+    },
+    {
+      "word": "who",
+      "start": 113.6,
+      "end": 113.68,
+      "censor": false
+    },
+    {
+      "word": "blasts",
+      "start": 113.72,
+      "end": 114.0,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 114.04,
+      "end": 114.08,
+      "censor": false
+    },
+    {
+      "word": "AC",
+      "start": 114.16,
+      "end": 114.48,
+      "censor": false
+    },
+    {
+      "word": "at",
+      "start": 114.52,
+      "end": 114.56,
+      "censor": false
+    },
+    {
+      "word": "65\u00b0",
+      "start": 114.72,
+      "end": 115.36,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 115.46,
+      "end": 115.76,
+      "censor": false
+    },
+    {
+      "word": "follow",
+      "start": 115.88,
+      "end": 116.0,
+      "censor": false
+    },
+    {
+      "word": "Mr.",
+      "start": 116.08,
+      "end": 116.24,
+      "censor": false
+    },
+    {
+      "word": "Nut",
+      "start": 116.4,
+      "end": 116.48,
+      "censor": false
+    },
+    {
+      "word": "Explains",
+      "start": 116.56,
+      "end": 117.04,
+      "censor": false
+    },
+    {
+      "word": "before",
+      "start": 117.12,
+      "end": 117.36,
+      "censor": false
+    },
+    {
+      "word": "I",
+      "start": 117.4,
+      "end": 117.44,
+      "censor": false
+    },
+    {
+      "word": "lose",
+      "start": 117.52,
+      "end": 117.68,
+      "censor": false
+    },
+    {
+      "word": "my",
+      "start": 117.8,
+      "end": 117.92,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 118.0,
+      "end": 118.24,
+      "censor": true,
+      "len": 7
+    },
+    {
+      "word": "mind!",
+      "start": 118.4,
+      "end": 119.04,
+      "censor": false
+    }
+  ]
+}

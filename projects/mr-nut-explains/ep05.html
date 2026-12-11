@@ -1,0 +1,619 @@
+<!doctype html>
+<!--
+  DIRECTION — Mr. Nut Explains: Episode 5 (1:30 Mega Episode — "5 Lies Your Parents Told You!", 89.2s)
+  Voice: ElevenLabs eleven_v4 (XAezqB2SuTKEhjCMe7Oy) + 8 millisecond-synced bleeps (audio/ep05-voice.mp3)
+  Meme Overlays: Chroma-keyed Pixabay transparent WebMs (assets/memes/explosion.webm, assets/memes/sunglasses.webm)
+  SFX: Reusable local library (audio/sfx/slam.wav, pop.wav, whoosh.wav, bubbles.wav, ding.wav)
+  Data: pass --data projects/mr-nut-explains/audio/ep05-words.json
+-->
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="89.2" data-safe-zone="reels" data-bpm="120">
+<head>
+  <link rel="stylesheet" href="brand/kit.css">
+  <style>
+    .scene { position: absolute; inset: 0; overflow: hidden; }
+    .cam-wrap { position: absolute; inset: 0; }
+    .sunburst {
+      position: absolute; left: 50%; top: 44%;
+      width: 2400px; height: 2400px; margin: -1200px 0 0 -1200px;
+      background: repeating-conic-gradient(from 0deg, rgba(255, 107, 53, 0.085) 0deg 10deg, transparent 10deg 20deg);
+      pointer-events: none;
+    }
+
+    /* Top bar */
+    .top-bar {
+      position: absolute; top: 226px; left: 64px; right: 64px;
+      display: flex; justify-content: space-between; align-items: center; z-index: 6;
+    }
+    .brand-pill { padding: 8px 24px; font-size: 28px; background: var(--yellow); transform: rotate(-1deg); }
+    .ep-pill { padding: 8px 22px; font-size: 26px; background: #c92a2a; color: #ffffff; transform: rotate(1deg); }
+
+    /* ======================================================
+       ZONE 1: MAIN EXPLAINER STAGE (top: 294..1060px, h=766px)
+       ====================================================== */
+    .explainer-stage {
+      position: absolute; top: 294px; left: 64px; width: 952px; height: 766px;
+      background: #fffdf7; border: 6px solid var(--ink); border-radius: 32px;
+      box-shadow: 10px 10px 0 var(--ink); overflow: hidden; z-index: 4;
+    }
+    .stage-panel { position: absolute; inset: 0; opacity: 0; }
+    #panel-0 { opacity: 1; background: radial-gradient(circle at 50% 45%, #ffd166 0%, #fff8eb 72%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 36px; text-align: center; }
+
+    .panel-title {
+      position: absolute; top: 22px; left: 28px; right: 28px; text-align: center;
+      font-size: 48px; font-weight: 900; line-height: 1.02; text-transform: uppercase;
+      color: var(--ink); margin: 0; z-index: 3;
+    }
+    .panel-title em { font-style: normal; color: #c92a2a; }
+
+    /* Hook Panel 0 */
+    .hook-title {
+      font-size: 86px; line-height: 0.94; font-weight: 900; text-transform: uppercase;
+      color: #ff6b35; -webkit-text-stroke: 6px var(--ink); paint-order: stroke fill;
+      text-shadow: 8px 8px 0 var(--ink); margin: 0;
+    }
+    .hook-title span { display: block; color: #c92a2a; font-size: 98px; }
+    .num-strip { display: flex; gap: 18px; }
+    .num-chip {
+      width: 112px; height: 112px; border-radius: 22px; border: 6px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink); display: grid; place-items: center;
+      font-size: 56px; font-weight: 900; color: var(--ink); background: #ffffff;
+    }
+    .stay-pill {
+      padding: 14px 34px; background: var(--ink); color: #ffd166;
+      border: 5px solid #c92a2a; border-radius: 999px; font-size: 38px; font-weight: 900;
+    }
+
+    /* Reusable Comic Meme Stamp */
+    .meme-stamp {
+      position: absolute; left: 50%; top: 375px; width: 520px; margin-left: -260px;
+      padding: 14px 20px; border: 10px solid #c92a2a; border-radius: 20px;
+      background: rgba(255, 253, 247, 0.96); color: #c92a2a;
+      font-size: 84px; font-weight: 900; letter-spacing: 0.05em; text-align: center;
+      box-shadow: 8px 8px 0 rgba(30, 27, 46, 0.3); transform: rotate(-10deg) scale(2.0);
+      opacity: 0; z-index: 7;
+    }
+
+    /* Panel 1: Knuckles */
+    #panel-1 { background: #fff5f5; }
+    .trophy-pill {
+      position: absolute; left: 50%; bottom: 34px; width: 640px; margin-left: -320px;
+      padding: 14px 24px; background: #2f9e44; color: #ffffff; border: 6px solid var(--ink);
+      border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); font-size: 38px; font-weight: 900;
+      text-align: center; opacity: 0; z-index: 5;
+    }
+
+    /* Panel 2: Pool 30 Min */
+    #panel-2 { background: #d0ebff; }
+    .clock-pill {
+      position: absolute; left: 50%; top: 116px; width: 380px; margin-left: -190px;
+      padding: 12px 24px; background: #ffd166; color: var(--ink); border: 6px solid var(--ink);
+      border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); font-size: 54px; font-weight: 900;
+      text-align: center; z-index: 5;
+    }
+
+    /* Panel 3: Shaving Hair Follicle */
+    #panel-3 { background: #fff4e6; }
+
+    /* Panel 4: WWII Carrot Radar */
+    #panel-4 { background: #0b1d13; }
+    #panel-4 .panel-title { color: #d8f5a2; }
+    #panel-4 .panel-title em { color: #ff922b; }
+
+    /* Panel 5: 10% -> 100% Brain */
+    #panel-5 { background: #1a1033; }
+    #panel-5 .panel-title { color: #fff8eb; }
+    #panel-5 .panel-title em { color: #ffd166; }
+    .brain-pill {
+      position: absolute; left: 50%; bottom: 36px; width: 520px; margin-left: -260px;
+      padding: 14px 24px; background: #c92a2a; color: #ffffff; border: 6px solid var(--ink);
+      border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); font-size: 44px; font-weight: 900;
+      text-align: center; z-index: 5;
+    }
+
+    /* Panel 6: Final CTA */
+    #panel-6 {
+      background: radial-gradient(circle at 50% 45%, #ffd166 0%, #fff8eb 72%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 28px; padding: 44px; text-align: center;
+    }
+    .cta-big {
+      font-size: 84px; line-height: 0.96; font-weight: 900; text-transform: uppercase;
+      color: var(--accent); -webkit-text-stroke: 5px var(--ink); paint-order: stroke fill;
+      text-shadow: 7px 7px 0 var(--ink); margin: 0;
+    }
+    .cta-big span { display: block; color: #cca752; }
+    .cta-card {
+      background: var(--surface); border: 6px solid var(--ink); border-radius: 26px;
+      box-shadow: 10px 10px 0 var(--ink); padding: 22px 34px; font-size: 38px;
+      font-weight: 900; color: var(--ink); text-transform: uppercase;
+    }
+    .cta-follow {
+      background: #c92a2a; color: #fff8eb; border: 6px solid var(--ink); border-radius: 999px;
+      box-shadow: 8px 8px 0 var(--ink); padding: 18px 46px; font-size: 46px;
+      font-weight: 900; text-transform: uppercase;
+    }
+
+    /* ======================================================
+       PIXABAY CHROMA-KEYED TRANSPARENT PNG SEQUENCE OVERLAY
+       ====================================================== */
+    #meme-overlay {
+      position: absolute; left: 64px; top: 310px; width: 952px; height: 740px;
+      object-fit: contain; pointer-events: none; z-index: 9; opacity: 0;
+    }
+
+    /* ======================================================
+       ZONE 2: SPEECH BUBBLE SUBTITLES (tail tracks Mr. Nut!)
+       ====================================================== */
+    .speech-wrap { position: absolute; top: 1086px; left: 68px; right: 68px; z-index: 7; }
+    .sub-box {
+      position: relative; width: 100%; min-height: 215px; background: var(--surface);
+      border: 6px solid var(--ink); border-radius: 28px; box-shadow: 10px 10px 0 var(--ink);
+      padding: 22px 30px; display: flex; flex-wrap: wrap; align-content: center;
+      justify-content: center; gap: 8px 14px; font-size: 48px; line-height: 1.14;
+      font-weight: 900; color: var(--ink); text-transform: uppercase;
+    }
+    .speech-tail {
+      position: absolute; left: 50%; bottom: -22px; width: 40px; height: 40px; margin-left: -20px;
+      background: var(--surface); border-right: 6px solid var(--ink); border-bottom: 6px solid var(--ink);
+      transform: rotate(45deg); z-index: 2;
+    }
+    .sub-word { display: inline-block; }
+    .sub-word.active { color: #d9480f; transform: scale(1.1); }
+    .sub-word.censor {
+      background: #c92a2a; color: #fff3bf; padding: 2px 14px; border: 4px solid var(--ink);
+      border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); letter-spacing: 0.05em;
+    }
+
+    /* ======================================================
+       ZONE 3: MR. NUT PACING LEFT <-> RIGHT AT THE BOTTOM
+       ====================================================== */
+    .nut-stage { position: absolute; left: 0; right: 0; bottom: 0; height: 520px; overflow: hidden; z-index: 8; pointer-events: none; }
+    .nut-mover { position: absolute; left: 50%; bottom: 0; width: 780px; height: 520px; margin-left: -390px; transform-origin: 50% 100%; }
+    .nut-rig { position: relative; width: 100%; height: 100%; transform-origin: 50% 100%; }
+    .nut-png {
+      position: absolute; left: 50%; top: -28px; width: 770px; height: 770px; margin-left: -385px;
+      object-fit: contain; filter: drop-shadow(0 8px 0 rgba(30, 27, 46, 0.22)); opacity: 0;
+    }
+    #nut-anger { opacity: 1; }
+
+    /* Meme RGB Glitch + Flash */
+    .glitch-active { filter: contrast(1.18) saturate(1.3); }
+    .flash { position: absolute; inset: 0; background: #ffffff; opacity: 0; pointer-events: none; z-index: 12; }
+  </style>
+</head>
+<body>
+  <!-- AUDIO TRACKS: ElevenLabs v4 (XAezqB2SuTKEhjCMe7Oy) + cached local SFX -->
+  <audio src="audio/ep05-voice.mp3" data-start="0" data-volume="1.0"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="0.08" data-volume="0.55"></audio>
+  <audio src="audio/sfx/pop.wav" data-start="10.16" data-volume="0.5"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="14.04" data-volume="0.65"></audio>
+  <audio src="audio/sfx/bubbles.wav" data-start="15.8" data-duration="3.6" data-volume="0.32" loop></audio>
+  <audio src="audio/sfx/ding.wav" data-start="20.84" data-volume="0.55"></audio>
+  <audio src="audio/sfx/whoosh.wav" data-start="24.3" data-volume="0.5"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="31.28" data-volume="0.6"></audio>
+  <audio src="audio/sfx/whoosh.wav" data-start="38.25" data-volume="0.5"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="49.72" data-volume="0.65"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="50.8" data-volume="0.55"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="55.2" data-volume="0.6"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="60.96" data-volume="0.5"></audio>
+  <audio src="audio/sfx/whoosh.wav" data-start="66.7" data-volume="0.5"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="73.57" data-volume="0.65"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="76.4" data-volume="0.55"></audio>
+  <audio src="audio/sfx/ding.wav" data-start="80.96" data-volume="0.55"></audio>
+  <audio src="audio/sfx/slam.wav" data-start="87.48" data-volume="0.6"></audio>
+
+  <section class="scene" id="s1">
+    <div class="cam-wrap" id="cam">
+      <div class="sunburst" id="sunburst"></div>
+      <div class="comic-dots"></div>
+      <div class="angry-vignette" id="rage"></div>
+
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="cartoon-badge brand-pill" data-pulse="beat 0.03 0.2" data-check="carry-ok">MR. NUT EXPLAINS</div>
+        <div class="cartoon-badge ep-pill" id="count-pill" data-check="carry-ok">5 LIES!</div>
+      </div>
+
+      <!-- ZONE 1: MAIN CARTOON EXPLAINER STAGE -->
+      <div class="explainer-stage" id="stage">
+
+        <!-- PANEL 0 (0.00 - 10.10s): HOOK -->
+        <div class="stage-panel" id="panel-0">
+          <h1 class="hook-title">5 LIES YOUR<span>PARENTS TOLD YOU!</span></h1>
+          <div class="num-strip">
+            <div class="num-chip" style="background:#ffd166">5</div>
+            <div class="num-chip" style="background:#74c0fc">4</div>
+            <div class="num-chip" style="background:#ff9f68">3</div>
+            <div class="num-chip" style="background:#51cf66">2</div>
+            <div class="num-chip" style="background:#ff4d8d;color:#fff">1</div>
+          </div>
+          <div class="stay-pill" data-pulse="beat 0.05 0.2">STAY FOR #1!</div>
+        </div>
+
+        <!-- PANEL 1 (10.10 - 24.30s): LIE #5 — KNUCKLE CRACKING -->
+        <div class="stage-panel" id="panel-1">
+          <h2 class="panel-title">#5: CRACKING <em>KNUCKLES!</em></h2>
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Joint fluid capsule -->
+            <ellipse cx="476" cy="395" rx="220" ry="155" fill="#d0ebff" stroke="#1e1b2e" stroke-width="8"/>
+            <!-- Upper & lower cartoon bones -->
+            <path d="M405 125 L405 310 C405 345 547 345 547 310 L547 125 Z" fill="#fff8eb" stroke="#1e1b2e" stroke-width="8"/>
+            <path d="M405 640 L405 475 C405 440 547 440 547 475 L547 640 Z" fill="#fff8eb" stroke="#1e1b2e" stroke-width="8"/>
+            <!-- Popping Nitrogen Gas Bubbles (animated in onFrame) -->
+            <g fill="#3a86ff" stroke="#1e1b2e" stroke-width="5">
+              <circle id="nb1" cx="420" cy="395" r="24"/>
+              <circle id="nb2" cx="480" cy="385" r="32"/>
+              <circle id="nb3" cx="535" cy="402" r="22"/>
+            </g>
+            <text x="476" y="395" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="34" fill="#1e1b2e" dy="95">NITROGEN GAS BUBBLES!</text>
+          </svg>
+          <div class="meme-stamp" id="stamp-5" data-check="overlap-ok">MYTH!</div>
+          <div class="trophy-pill" id="trophy-5">60 YRS CRACKING = 0 ARTHRITIS!</div>
+        </div>
+
+        <!-- PANEL 2 (24.30 - 38.25s): LIE #4 — WAIT 30 MIN TO SWIM -->
+        <div class="stage-panel" id="panel-2">
+          <h2 class="panel-title">#4: WAIT <em>30 MIN</em> TO SWIM!</h2>
+          <div class="clock-pill" id="pool-clock">30:00</div>
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Animated Pool Water Wave -->
+            <path id="pool-water" d="M0 490 L952 490 L952 766 L0 766 Z" fill="#3a86ff" opacity="0.9"/>
+            <path id="pool-foam" d="M0 490 L952 490" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+            <!-- Happy Floating Cartoon Sandwich -->
+            <g id="sandwich" transform="translate(476, 440)">
+              <path d="M-125 40 L0 -85 L125 40 Z" fill="#ffd166" stroke="#1e1b2e" stroke-width="8" stroke-linejoin="round"/>
+              <path d="M-112 40 L112 40 L112 68 L-112 68 Z" fill="#ff6b35" stroke="#1e1b2e" stroke-width="7"/>
+              <path d="M-118 22 Q-60 40 0 22 Q60 40 118 22" fill="none" stroke="#2f9e44" stroke-width="14" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <div class="meme-stamp" id="stamp-4" data-check="overlap-ok">TOTAL CAP!</div>
+        </div>
+
+        <!-- PANEL 3 (38.25 - 50.70s): LIE #3 — SHAVING MAKES HAIR THICKER -->
+        <div class="stage-panel" id="panel-3">
+          <h2 class="panel-title">#3: SHAVING = <em>THICKER HAIR?!</em></h2>
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Skin Layer -->
+            <rect x="0" y="470" width="952" height="296" fill="#ffc9c9" stroke="#1e1b2e" stroke-width="8"/>
+            <text x="476" y="705" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="38" fill="#1e1b2e">ROOT STAYS IDENTICAL THICKNESS!</text>
+            <!-- Left: Before (tapered tip) -->
+            <g transform="translate(275, 470)">
+              <path d="M-26 165 L-26 0 L0 -195 L26 0 L26 165 Z" fill="#1e1b2e"/>
+              <text x="0" y="-225" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="36" fill="#1e1b2e">BEFORE (SOFT TIP)</text>
+            </g>
+            <!-- Right: After (blunt flat cut!) -->
+            <g transform="translate(675, 470)">
+              <path d="M-26 165 L-26 -110 L26 -110 L26 165 Z" fill="#1e1b2e"/>
+              <text x="0" y="-145" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="36" fill="#c92a2a">AFTER (FLAT BLUNT)</text>
+            </g>
+            <!-- Animated Sliding Cartoon Razor -->
+            <g id="razor-prop" transform="translate(140, 355)">
+              <rect x="-70" y="-22" width="140" height="44" rx="10" fill="#74c0fc" stroke="#1e1b2e" stroke-width="7"/>
+              <rect x="-56" y="-8" width="112" height="16" fill="#e9ecef" stroke="#1e1b2e" stroke-width="4"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- PANEL 4 (50.70 - 66.70s): LIE #2 — CARROTS = WWII RADAR PROPAGANDA -->
+        <div class="stage-panel" id="panel-4">
+          <h2 class="panel-title">#2: CARROTS = <em>WWII RADAR LIE!</em></h2>
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Spinning Green 1940 British Radar Screen -->
+            <g transform="translate(476, 430)">
+              <circle cx="0" cy="0" r="245" fill="#081c15" stroke="#51cf66" stroke-width="10"/>
+              <circle cx="0" cy="0" r="170" fill="none" stroke="#51cf66" stroke-width="4" opacity="0.5"/>
+              <circle cx="0" cy="0" r="95" fill="none" stroke="#51cf66" stroke-width="4" opacity="0.5"/>
+              <line x1="-245" y1="0" x2="245" y2="0" stroke="#51cf66" stroke-width="3" opacity="0.4"/>
+              <line x1="0" y1="-245" x2="0" y2="245" stroke="#51cf66" stroke-width="3" opacity="0.4"/>
+              <!-- Sweeping Radar Beam -->
+              <g id="radar-sweep">
+                <path d="M0 0 L0 -240 A240 240 0 0 1 135 -198 Z" fill="#51cf66" opacity="0.38"/>
+                <line x1="0" y1="0" x2="0" y2="-240" stroke="#b2f2bb" stroke-width="7"/>
+              </g>
+              <!-- Glowing Blips -->
+              <circle cx="95" cy="-85" r="14" fill="#ffd166"/>
+              <circle cx="-110" cy="70" r="12" fill="#ff6b35"/>
+              <text x="0" y="295" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="38" fill="#ffd166">1940 SECRET BRITISH RADAR</text>
+            </g>
+          </svg>
+          <div class="meme-stamp" id="stamp-2" data-check="overlap-ok">PROPAGANDA!</div>
+        </div>
+
+        <!-- PANEL 5 (66.70 - 80.85s): LIE #1 — 10% -> 100% OF YOUR BRAIN -->
+        <div class="stage-panel" id="panel-5">
+          <h2 class="panel-title">#1: ONLY <em>10%</em> OF YOUR BRAIN?!</h2>
+          <svg viewBox="0 0 952 766" width="952" height="766" style="position:absolute;inset:0">
+            <!-- Giant Cartoon Brain -->
+            <g transform="translate(476, 375)">
+              <g id="brain-hero">
+                <path id="brain-body" d="M-195 10 C-230 -95 -135 -185 -35 -170 C15 -205 135 -195 180 -105 C245 -70 235 65 155 110 C125 165 -25 165 -65 125 C-155 145 -225 85 -195 10 Z" fill="#ff8fa3" stroke="#1e1b2e" stroke-width="10" stroke-linejoin="round"/>
+                <!-- Brain folds -->
+                <path d="M-110 -60 Q-45 -110 0 -55 Q55 -115 115 -50 M-125 35 Q-55 0 10 40 Q80 0 135 45" fill="none" stroke="#1e1b2e" stroke-width="8" stroke-linecap="round"/>
+                <!-- Active Percent Text -->
+                <text id="brain-pct" x="0" y="24" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="94" fill="#ffffff" stroke="#1e1b2e" stroke-width="5" paint-order="stroke fill">10%</text>
+              </g>
+            </g>
+          </svg>
+          <div class="brain-pill" id="brain-pill">FAKE: 10% ACTIVE</div>
+        </div>
+
+        <!-- PANEL 6 (80.85 - 89.20s): FINAL CTA -->
+        <div class="stage-panel" id="panel-6">
+          <h2 class="cta-big">MR. NUT<span>EXPLAINS</span></h2>
+          <div class="cta-card">COMMENT YOUR SCORE (0–5)!</div>
+          <div class="cta-follow" data-pulse="beat 0.04 0.2">FOLLOW FOR LOUD FACTS</div>
+        </div>
+      </div>
+
+      <!-- PIXABAY TRANSPARENT CHROMA-KEYED MEME OVERLAY -->
+      <img id="meme-overlay" alt="">
+
+      <!-- ZONE 2: SPEECH BUBBLE SUBTITLES -->
+      <div class="speech-wrap">
+        <div class="speech-tail" id="speech-tail"></div>
+        <div class="sub-box" id="sub-box" data-check="carry-ok"></div>
+      </div>
+
+      <!-- ZONE 3: MR. NUT PACING LEFT <-> RIGHT AT THE BOTTOM -->
+      <div class="nut-stage">
+        <div class="nut-mover" id="nut-mover">
+          <div class="nut-rig" id="nut-rig">
+            <img class="nut-png" id="nut-anger" src="assets/anger.png" alt="Angry Mr. Nut">
+            <img class="nut-png" id="nut-contempt" src="assets/contempt.png" alt="Contempt Mr. Nut">
+            <img class="nut-png" id="nut-disgusted" src="assets/disgusted.png" alt="Disgusted Mr. Nut">
+            <img class="nut-png" id="nut-surprise" src="assets/surprise.png" alt="Surprise Mr. Nut">
+            <img class="nut-png" id="nut-happiness" src="assets/happiness.png" alt="Happy Mr. Nut">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <script>
+    const tl = gm.timeline('#s1');
+
+    const ALL_NUTS = ['#nut-anger', '#nut-contempt', '#nut-disgusted', '#nut-surprise', '#nut-happiness'];
+    function swapNut(at, showId) {
+      for (const id of ALL_NUTS) tl.set(id, { opacity: id === showId ? 1 : 0 }, at);
+      tl.fromTo('#nut-rig',
+        { scaleX: 1.12, scaleY: 0.9, y: 18 },
+        { scaleX: 1, scaleY: 1, y: 0, duration: 0.34, ease: 'elastic.out(1.1, 0.45)' },
+        at
+      );
+    }
+
+    tl.to('#sunburst', { rotate: 280, duration: 89.2, ease: 'linear' }, 0);
+
+    // PANEL 0 (0.00 - 10.10s): HOOK
+    tl.from('#panel-0 .num-chip', { y: 50, scale: 0.4, opacity: 0, duration: 0.35, stagger: 0.08, ease: 'back.out(2.0)' }, 0.3)
+      .fromTo('#rage', { opacity: 0.72 }, { opacity: 0.16, duration: 0.6 }, 0)
+      .to('#panel-0', { opacity: 0, duration: 0.2 }, 9.9);
+
+    // PANEL 1 (10.10 - 24.30s): #5 KNUCKLES
+    tl.set('#panel-1', { opacity: 1 }, 10.1)
+      .fromTo('#stamp-5', { opacity: 1, scale: 2.0, rotate: -20 }, { scale: 1, rotate: -10, duration: 0.22, ease: 'power3.in' }, 13.82)
+      .fromTo('#flash', { opacity: 0.5 }, { opacity: 0, duration: 0.16 }, 14.04)
+      .to('#stamp-5', { opacity: 0, duration: 0.2 }, 19.8)
+      .fromTo('#trophy-5', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.36, ease: 'back.out(1.7)' }, 20.84)
+      .to('#panel-1', { opacity: 0, duration: 0.2 }, 24.1);
+
+    swapNut(10.16, '#nut-anger');
+    swapNut(18.5, '#nut-contempt');
+
+    // PANEL 2 (24.30 - 38.25s): #4 SWIMMING 30 MIN
+    tl.set('#panel-2', { opacity: 1 }, 24.3)
+      .to('#rage', { opacity: 0, duration: 0.25 }, 24.3)
+      .fromTo('#stamp-4', { opacity: 1, scale: 2.0, rotate: 16 }, { scale: 1, rotate: 8, duration: 0.22, ease: 'power3.in' }, 31.08)
+      .fromTo('#flash', { opacity: 0.4 }, { opacity: 0, duration: 0.15 }, 31.28)
+      .to('#panel-2', { opacity: 0, duration: 0.2 }, 38.05);
+
+    swapNut(24.4, '#nut-contempt');
+    swapNut(31.28, '#nut-anger');
+
+    // PANEL 3 (38.25 - 50.70s): #3 SHAVING HAIR
+    tl.set('#panel-3', { opacity: 1 }, 38.25)
+      .to('#razor-prop', { x: 540, duration: 1.4, ease: 'power2.inOut' }, 43.2)
+      .to('#razor-prop', { x: 140, duration: 1.0, ease: 'power2.inOut' }, 46.0)
+      .fromTo('#flash', { opacity: 0.48 }, { opacity: 0, duration: 0.16 }, 49.72)
+      .to('#panel-3', { opacity: 0, duration: 0.2 }, 50.5);
+
+    swapNut(38.32, '#nut-disgusted');
+    swapNut(49.5, '#nut-anger');
+
+    // PANEL 4 (50.70 - 66.70s): #2 CARROTS WWII RADAR
+    tl.set('#panel-4', { opacity: 1 }, 50.7)
+      .to('#rage', { opacity: 0, duration: 0.25 }, 50.7)
+      .fromTo('#stamp-2', { opacity: 1, scale: 2.0, rotate: -18 }, { scale: 1, rotate: -8, duration: 0.22, ease: 'power3.in' }, 55.0)
+      .to('#stamp-2', { opacity: 0, duration: 0.2 }, 58.6)
+      .fromTo('#flash', { opacity: 0.4 }, { opacity: 0, duration: 0.15 }, 55.2)
+      .to('#panel-4', { opacity: 0, duration: 0.2 }, 66.5);
+
+    swapNut(50.8, '#nut-surprise');
+
+    // PANEL 5 (66.70 - 80.85s): #1 10% -> 100% BRAIN
+    tl.set('#panel-5', { opacity: 1 }, 66.7)
+      .fromTo('#flash', { opacity: 0.5 }, { opacity: 0, duration: 0.16 }, 73.57)
+      .to('#brain-hero', { scale: 1.14, duration: 0.4, ease: 'elastic.out(1.1, 0.45)' }, 76.4)
+      .to('#panel-5', { opacity: 0, duration: 0.2 }, 80.65);
+
+    swapNut(66.8, '#nut-anger');
+    swapNut(76.4, '#nut-surprise');
+
+    // PANEL 6 (80.85 - 89.20s): FINAL CTA
+    tl.set('#panel-6', { opacity: 1 }, 80.85)
+      .fromTo('#panel-6 .cta-big', { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.36, ease: 'back.out(1.8)' }, 80.9)
+      .fromTo('#panel-6 .cta-card', { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: 'back.out(1.6)' }, 81.2)
+      .fromTo('#panel-6 .cta-follow', { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: 'back.out(1.8)' }, 85.1)
+      .fromTo('#rage', { opacity: 0.85 }, { opacity: 0.25, duration: 0.5 }, 87.48);
+
+    swapNut(80.96, '#nut-happiness');
+    swapNut(87.0, '#nut-anger');
+
+    // Camera shakes & confetti
+    gm.camera('#cam')
+      .shake(0.08, { amount: 15, duration: 0.3 })
+      .shake(4.56, { amount: 14, duration: 0.26 })
+      .shake(14.04, { amount: 24, duration: 0.42 })
+      .shake(31.28, { amount: 18, duration: 0.3 })
+      .shake(49.72, { amount: 24, duration: 0.4 })
+      .shake(55.20, { amount: 16, duration: 0.28 })
+      .shake(73.57, { amount: 24, duration: 0.42 })
+      .shake(87.48, { amount: 20, duration: 0.34 });
+
+    gm.burst('#s1', { at: 76.4, kind: 'sparks', x: 540, y: 680, count: 55, speed: 1400, spread: 360, colors: ['#ffd166', '#2ec4b6', '#ff4d8d', '#ffffff'] });
+    gm.burst('#s1', { at: 80.96, kind: 'confetti', x: 540, y: 720, count: 70, speed: 1250, spread: 160, angle: -90, colors: ['#ff6b35', '#2ec4b6', '#ffd166', '#3a86ff', '#ff4d8d'] });
+
+    // =====================================================
+    // LIVE ANIMATIONS + SCOREBOARD + MR. NUT L <-> R PACING
+    // =====================================================
+    const countPill = document.getElementById('count-pill');
+    const nb1 = document.getElementById('nb1'), nb2 = document.getElementById('nb2'), nb3 = document.getElementById('nb3');
+    const poolWater = document.getElementById('pool-water'), poolFoam = document.getElementById('pool-foam');
+    const sandwich = document.getElementById('sandwich');
+    const poolClock = document.getElementById('pool-clock');
+    const radarSweep = document.getElementById('radar-sweep');
+    const brainBody = document.getElementById('brain-body');
+    const brainPct = document.getElementById('brain-pct');
+    const brainPill = document.getElementById('brain-pill');
+    const subBox = document.getElementById('sub-box');
+    const nutMover = document.getElementById('nut-mover');
+    const speechTail = document.getElementById('speech-tail');
+    const stageEl = document.getElementById('stage');
+    const memeOverlay = document.getElementById('meme-overlay');
+    const MEME_CUES = [
+      { kind: 'explosion', start: 14.04, dur: 2.1, frames: 33 },
+      { kind: 'explosion', start: 49.72, dur: 1.9, frames: 33 },
+      { kind: 'explosion', start: 73.57, dur: 2.1, frames: 33 }
+    ];
+
+    const ALL_WORDS = (window.gm && gm.data && gm.data.words) ? gm.data.words : [];
+    const PAGES = [];
+    {
+      let cur = [];
+      for (let i = 0; i < ALL_WORDS.length; i++) {
+        const w = ALL_WORDS[i];
+        const prev = ALL_WORDS[i - 1];
+        const gap = prev ? (w.start - prev.end) : 0;
+        const prevEndPunct = prev && /[.!?]$/.test(prev.word);
+        if (cur.length >= 6 || (cur.length >= 3 && (prevEndPunct || gap > 0.45))) {
+          PAGES.push({ start: cur[0].start, end: w.start, words: cur });
+          cur = [];
+        }
+        cur.push(w);
+      }
+      if (cur.length) PAGES.push({ start: cur[0].start, end: 999, words: cur });
+      if (PAGES.length) PAGES[0].start = 0;
+    }
+
+    const GLYPHS = ['$','#','@','%','!','&','*','?'];
+    function scramble(seed, len) {
+      let out = '';
+      for (let i = 0; i < len; i++) {
+        out += GLYPHS[(seed * 7 + i * 3 + Math.floor(seed / 2)) % GLYPHS.length];
+      }
+      return out;
+    }
+
+    gm.onFrame((t) => {
+      const tick = Math.floor(t * 14);
+
+      // Live Top-Right Countdown Scoreboard
+      if (t < 10.1) countPill.textContent = '5 LIES!';
+      else if (t < 24.3) countPill.textContent = 'LIE #5 OF 5';
+      else if (t < 38.25) countPill.textContent = 'LIE #4 OF 5';
+      else if (t < 50.7) countPill.textContent = 'LIE #3 OF 5';
+      else if (t < 66.7) countPill.textContent = 'LIE #2 OF 5';
+      else if (t < 80.85) countPill.textContent = 'LIE #1 OF 5';
+      else countPill.textContent = 'BUSTED!';
+
+      // Panel 1: Popping nitrogen bubbles
+      nb1.setAttribute('r', String((14 + Math.abs(Math.sin(t * 6.5)) * 18).toFixed(1)));
+      nb2.setAttribute('r', String((18 + Math.abs(Math.sin(t * 5.2 + 1)) * 22).toFixed(1)));
+      nb3.setAttribute('r', String((12 + Math.abs(Math.sin(t * 7.1 + 2)) * 16).toFixed(1)));
+
+      // Panel 2: Pool water wave + bobbing sandwich + countdown clock
+      const wY = 500 + Math.sin(t * 3.0) * 10;
+      let wD = '';
+      for (let x = 0; x <= 952; x += 28) {
+        const y = wY + Math.sin((x / 952) * Math.PI * 5 + t * 4.5) * 16;
+        wD += (x === 0 ? `M ${x} ${y.toFixed(1)}` : ` L ${x} ${y.toFixed(1)}`);
+      }
+      poolFoam.setAttribute('d', wD);
+      poolWater.setAttribute('d', `${wD} L 952 766 L 0 766 Z`);
+      sandwich.setAttribute('transform', `translate(476, ${(435 + Math.sin(t * 4.2) * 16).toFixed(1)}) rotate(${(Math.sin(t * 3.0) * 8).toFixed(1)})`);
+      poolClock.textContent = t >= 31.28 ? '00:00 (SWIM!)' : '30:00 WAIT?';
+
+      // Panel 4: Spinning WWII Radar Sweep
+      radarSweep.setAttribute('transform', `rotate(${((t * 140) % 360).toFixed(1)})`);
+
+      // Panel 5: 10% -> 100% Brain Power-Up!
+      if (t >= 76.4) {
+        brainPct.textContent = '100%';
+        brainBody.setAttribute('fill', '#ffd166');
+        brainPill.textContent = 'FACT: ~100% ACTIVE!';
+        brainPill.style.background = '#2f9e44';
+      } else {
+        brainPct.textContent = '10%';
+        brainBody.setAttribute('fill', '#ff8fa3');
+        brainPill.textContent = 'MYTH: ONLY 10% USED';
+        brainPill.style.background = '#c92a2a';
+      }
+
+      // MR. NUT LEFT <-> RIGHT PACING + SPEECH-REACTIVE WOBBLE + MEME GLITCH ON BLEEPS
+      const paceX = Math.sin(t * 0.85) * 215;
+      const paceVel = Math.cos(t * 0.85);
+      const curWord = ALL_WORDS.find((w) => t >= w.start && t <= w.end);
+      const talking = Boolean(curWord);
+      const raging = Boolean(curWord && curWord.censor);
+
+      stageEl.classList.toggle('glitch-active', raging);
+
+      const rot = (paceVel * 4.0) + (
+        raging
+          ? Math.sin(t * 42) * 5.2
+          : talking
+            ? Math.sin(t * 9.5) * 3.0
+            : Math.sin(t * 3.0) * 1.4
+      );
+      const bobY = raging
+        ? Math.abs(Math.sin(t * 36)) * -18
+        : talking
+          ? Math.abs(Math.sin(t * 10.5)) * -14
+          : Math.abs(Math.sin(t * 3.4)) * -6;
+      const sx = talking ? 1 + Math.sin(t * 10.5) * 0.03 : 1 + Math.sin(t * 3.4) * 0.014;
+      const sy = talking ? 1 - Math.sin(t * 10.5) * 0.03 : 1 - Math.sin(t * 3.4) * 0.014;
+
+      nutMover.style.transform = `translate3d(${paceX.toFixed(1)}px, ${bobY.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`;
+      const tailOffset = Math.max(-240, Math.min(240, paceX * 0.95));
+      speechTail.style.transform = `translateX(${tailOffset.toFixed(1)}px) rotate(45deg)`;
+
+      // Pixabay chroma-keyed transparent PNG sequence overlay
+      const cue = MEME_CUES.find((c) => t >= c.start && t < c.start + c.dur);
+      if (cue) {
+        const idx = Math.min(cue.frames, Math.max(1, Math.floor((t - cue.start) * 15) + 1));
+        const num = String(idx).padStart(3, '0');
+        const nextSrc = `assets/memes/${cue.kind}/f${num}.png`;
+        if (memeOverlay.getAttribute('src') !== nextSrc) memeOverlay.setAttribute('src', nextSrc);
+        memeOverlay.style.opacity = '1';
+      } else {
+        memeOverlay.style.opacity = '0';
+      }
+
+      // Word-synced speech bubble subtitles
+      if (!PAGES.length) return;
+      const page = PAGES.find((p) => t >= p.start && t < p.end) || PAGES[PAGES.length - 1];
+      subBox.innerHTML = page.words.map((w, idx) => {
+        const active = t >= w.start && t < w.end;
+        if (w.censor) {
+          const txt = scramble(tick + idx * 5, w.len || 6);
+          const r = ((tick + idx) % 2 === 0 ? -3 : 3);
+          return `<span class="sub-word censor" style="transform:rotate(${r}deg) scale(${active ? 1.08 : 1})">${txt}</span>`;
+        }
+        return `<span class="sub-word${active ? ' active' : ''}">${w.word}</span>`;
+      }).join('');
+    });
+  </script>
+</body>
+</html>

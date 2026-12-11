@@ -1,0 +1,106 @@
+<!doctype html>
+<html data-width="1640" data-height="624" data-fps="30" data-duration="1">
+<head>
+  <link rel="stylesheet" href="../brand/kit.css">
+  <style>
+    .scene {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 120px;
+    }
+    .safe-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 44px;
+      width: 1180px;
+      height: 460px;
+    }
+    .mascot-box {
+      position: relative;
+      width: 440px;
+      height: 440px;
+      flex: 0 0 auto;
+      mix-blend-mode: multiply;
+    }
+    .mascot-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transform: scale(1.08) translateY(8px);
+    }
+    .copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .eyebrow {
+      padding: 8px 22px;
+      font-size: 24px;
+      background: var(--accent-2);
+      color: var(--ink);
+      transform: rotate(-2deg);
+    }
+    .brand-title {
+      font-size: 108px;
+      line-height: 0.92;
+      color: var(--accent);
+      -webkit-text-stroke: 6px var(--ink);
+      paint-order: stroke fill;
+      text-shadow: 8px 8px 0 var(--ink);
+      text-transform: uppercase;
+    }
+    .brand-title span {
+      display: block;
+      color: var(--yellow);
+    }
+    .tagline {
+      padding: 12px 28px;
+      font-size: 32px;
+      background: var(--surface);
+      border: 5px solid var(--ink);
+      border-radius: 18px;
+      box-shadow: 7px 7px 0 var(--ink);
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      transform: rotate(1deg);
+    }
+    .tagline em {
+      font-style: normal;
+      color: var(--danger);
+    }
+    .star {
+      position: absolute;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div class="comic-bg"></div>
+    <div class="comic-dots"></div>
+
+    <!-- Decorative comic stars -->
+    <svg class="star" style="left:110px; top:70px" width="64" height="64" viewBox="0 0 64 64">
+      <path d="M32 4 L39 24 L60 32 L39 40 L32 60 L25 40 L4 32 L25 24 Z" fill="#ffd166" stroke="#1e1b2e" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="star" style="right:120px; bottom:72px" width="56" height="56" viewBox="0 0 64 64">
+      <path d="M32 4 L39 24 L60 32 L39 40 L32 60 L25 40 L4 32 L25 24 Z" fill="#2ec4b6" stroke="#1e1b2e" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+
+    <div class="safe-wrap">
+      <div class="mascot-box">
+        <img class="mascot-img" src="../assets/anger.jpg" alt="Angry Mr. Nut">
+      </div>
+      <div class="copy">
+        <div class="cartoon-badge eyebrow">NEW REELS EVERY WEEK</div>
+        <h1 class="comic-title brand-title">MR. NUT<span>EXPLAINS</span></h1>
+        <div class="tagline">LOUD FACTS. <em>ZERO CHILL.</em></div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

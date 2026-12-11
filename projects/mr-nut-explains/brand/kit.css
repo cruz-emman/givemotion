@@ -1,0 +1,104 @@
+:root {
+  --bg: #fff8eb;
+  --surface: #ffffff;
+  --ink: #1e1b2e;
+  --muted: #5e5a75;
+  --accent: #ff6b35;
+  --accent-2: #2ec4b6;
+  --blue: #3a86ff;
+  --yellow: #ffd166;
+  --pink: #ff4d8d;
+  --danger: #e63946;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Nunito, Inter, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+/* Comic radial burst background (subtle, keeps mascot readable) */
+.comic-bg {
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 209, 102, 0.28) 0%, rgba(255, 248, 235, 0) 58%),
+    repeating-conic-gradient(
+      from 0deg at 50% 48%,
+      rgba(255, 107, 53, 0.065) 0deg 8deg,
+      transparent 8deg 16deg
+    );
+  pointer-events: none;
+}
+
+/* Subtle dot pattern overlay */
+.comic-dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(30, 27, 46, 0.08) 2px, transparent 2px);
+  background-size: 32px 32px;
+  pointer-events: none;
+}
+
+/* Cartoon hard-shadow card */
+.cartoon-card {
+  background: var(--surface);
+  border: 6px solid var(--ink);
+  border-radius: 28px;
+  box-shadow: 10px 10px 0 var(--ink);
+}
+
+/* Cartoon pill badge */
+.cartoon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 6px 6px 0 var(--ink);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Chunky comic headline with crisp cel shadow */
+.comic-title {
+  font-family: Nunito, Inter, sans-serif;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.comic-note {
+  font-family: Caveat, cursive;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Seamless mascot blending on warm cream canvas (brightens cream bg to pure white so multiply is 100% invisible) */
+.mascot-img {
+  display: block;
+  filter: brightness(1.04) contrast(1.04);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Red angry vignette flash */
+.angry-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 45%, rgba(230, 57, 70, 0.42) 100%);
+  opacity: 0;
+  pointer-events: none;
+}

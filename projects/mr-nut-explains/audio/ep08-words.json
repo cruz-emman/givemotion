@@ -1,0 +1,2136 @@
+{
+  "duration": 127.96,
+  "bleeps": [
+    {
+      "start": 31.115,
+      "end": 31.47
+    }
+  ],
+  "words": [
+    {
+      "word": "Your",
+      "start": 0.08,
+      "end": 0.24,
+      "censor": false
+    },
+    {
+      "word": "grandpa",
+      "start": 0.4,
+      "end": 0.72,
+      "censor": false
+    },
+    {
+      "word": "bought",
+      "start": 0.8,
+      "end": 0.88,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 0.96,
+      "end": 1.12,
+      "censor": false
+    },
+    {
+      "word": "4-BEDROOM",
+      "start": 1.24,
+      "end": 1.68,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 1.76,
+      "end": 1.92,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 2.0,
+      "end": 2.16,
+      "censor": false
+    },
+    {
+      "word": "1985",
+      "start": 2.2,
+      "end": 3.04,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 3.16,
+      "end": 3.28,
+      "censor": false
+    },
+    {
+      "word": "$82,000",
+      "start": 3.36,
+      "end": 4.88,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 4.9,
+      "end": 4.96,
+      "censor": false
+    },
+    {
+      "word": "today",
+      "start": 5.04,
+      "end": 5.36,
+      "censor": false
+    },
+    {
+      "word": "that",
+      "start": 5.44,
+      "end": 5.68,
+      "censor": false
+    },
+    {
+      "word": "same",
+      "start": 5.84,
+      "end": 6.0,
+      "censor": false
+    },
+    {
+      "word": "crusty-ass",
+      "start": 6.08,
+      "end": 6.64,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 6.72,
+      "end": 6.96,
+      "censor": false
+    },
+    {
+      "word": "costs",
+      "start": 7.12,
+      "end": 7.32,
+      "censor": false
+    },
+    {
+      "word": "$420,000?!",
+      "start": 7.36,
+      "end": 9.173,
+      "censor": false
+    },
+    {
+      "word": "What",
+      "start": 9.227,
+      "end": 9.28,
+      "censor": false
+    },
+    {
+      "word": "kind",
+      "start": 9.36,
+      "end": 9.44,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 9.52,
+      "end": 9.6,
+      "censor": false
+    },
+    {
+      "word": "rigged",
+      "start": 9.68,
+      "end": 9.92,
+      "censor": false
+    },
+    {
+      "word": "bullshit",
+      "start": 10.04,
+      "end": 10.32,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 10.4,
+      "end": 10.48,
+      "censor": false
+    },
+    {
+      "word": "that?!",
+      "start": 10.56,
+      "end": 11.28,
+      "censor": false
+    },
+    {
+      "word": "Back",
+      "start": 11.42,
+      "end": 11.44,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 11.52,
+      "end": 11.6,
+      "censor": false
+    },
+    {
+      "word": "1985,",
+      "start": 11.64,
+      "end": 12.76,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 12.8,
+      "end": 12.88,
+      "censor": false
+    },
+    {
+      "word": "average",
+      "start": 12.96,
+      "end": 13.2,
+      "censor": false
+    },
+    {
+      "word": "American",
+      "start": 13.44,
+      "end": 13.68,
+      "censor": false
+    },
+    {
+      "word": "made",
+      "start": 13.8,
+      "end": 13.92,
+      "censor": false
+    },
+    {
+      "word": "$24,000",
+      "start": 14.0,
+      "end": 15.2,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 15.28,
+      "end": 15.36,
+      "censor": false
+    },
+    {
+      "word": "year.",
+      "start": 15.44,
+      "end": 16.04,
+      "censor": false
+    },
+    {
+      "word": "A",
+      "start": 16.08,
+      "end": 16.12,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 16.16,
+      "end": 16.4,
+      "censor": false
+    },
+    {
+      "word": "cost",
+      "start": 16.48,
+      "end": 16.64,
+      "censor": false
+    },
+    {
+      "word": "about",
+      "start": 16.72,
+      "end": 17.04,
+      "censor": false
+    },
+    {
+      "word": "3X",
+      "start": 17.16,
+      "end": 17.68,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 17.76,
+      "end": 17.84,
+      "censor": false
+    },
+    {
+      "word": "salary!",
+      "start": 17.92,
+      "end": 18.68,
+      "censor": false
+    },
+    {
+      "word": "Today?",
+      "start": 18.72,
+      "end": 19.387,
+      "censor": false
+    },
+    {
+      "word": "The",
+      "start": 19.413,
+      "end": 19.44,
+      "censor": false
+    },
+    {
+      "word": "average",
+      "start": 19.52,
+      "end": 19.76,
+      "censor": false
+    },
+    {
+      "word": "worker",
+      "start": 19.84,
+      "end": 20.08,
+      "censor": false
+    },
+    {
+      "word": "makes",
+      "start": 20.16,
+      "end": 20.32,
+      "censor": false
+    },
+    {
+      "word": "around",
+      "start": 20.52,
+      "end": 20.72,
+      "censor": false
+    },
+    {
+      "word": "$62,000",
+      "start": 20.84,
+      "end": 22.0,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 22.02,
+      "end": 22.08,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 22.16,
+      "end": 22.24,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 22.4,
+      "end": 22.56,
+      "censor": false
+    },
+    {
+      "word": "costs",
+      "start": 22.68,
+      "end": 22.84,
+      "censor": false
+    },
+    {
+      "word": "almost",
+      "start": 22.88,
+      "end": 23.28,
+      "censor": false
+    },
+    {
+      "word": "7X",
+      "start": 23.36,
+      "end": 23.92,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 24.0,
+      "end": 24.16,
+      "censor": false
+    },
+    {
+      "word": "salary!",
+      "start": 24.36,
+      "end": 24.96,
+      "censor": false
+    },
+    {
+      "word": "And",
+      "start": 25.027,
+      "end": 25.04,
+      "censor": false
+    },
+    {
+      "word": "then",
+      "start": 25.12,
+      "end": 25.28,
+      "censor": false
+    },
+    {
+      "word": "some",
+      "start": 25.4,
+      "end": 25.52,
+      "censor": false
+    },
+    {
+      "word": "rich",
+      "start": 25.68,
+      "end": 25.84,
+      "censor": false
+    },
+    {
+      "word": "jackass",
+      "start": 25.92,
+      "end": 26.4,
+      "censor": false
+    },
+    {
+      "word": "on",
+      "start": 26.48,
+      "end": 26.64,
+      "censor": false
+    },
+    {
+      "word": "TV",
+      "start": 26.72,
+      "end": 27.04,
+      "censor": false
+    },
+    {
+      "word": "has",
+      "start": 27.12,
+      "end": 27.2,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 27.28,
+      "end": 27.36,
+      "censor": false
+    },
+    {
+      "word": "nerve",
+      "start": 27.4,
+      "end": 27.6,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 27.64,
+      "end": 27.68,
+      "censor": false
+    },
+    {
+      "word": "tell",
+      "start": 27.76,
+      "end": 27.92,
+      "censor": false
+    },
+    {
+      "word": "you,",
+      "start": 27.96,
+      "end": 28.32,
+      "censor": false
+    },
+    {
+      "word": "Just",
+      "start": 28.4,
+      "end": 28.56,
+      "censor": false
+    },
+    {
+      "word": "stop",
+      "start": 28.64,
+      "end": 28.88,
+      "censor": false
+    },
+    {
+      "word": "buying",
+      "start": 28.96,
+      "end": 29.12,
+      "censor": false
+    },
+    {
+      "word": "iced",
+      "start": 29.2,
+      "end": 29.36,
+      "censor": false
+    },
+    {
+      "word": "coffee!",
+      "start": 29.44,
+      "end": 30.12,
+      "censor": false
+    },
+    {
+      "word": "Are",
+      "start": 30.16,
+      "end": 30.24,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 30.28,
+      "end": 30.32,
+      "censor": false
+    },
+    {
+      "word": "out",
+      "start": 30.4,
+      "end": 30.48,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 30.52,
+      "end": 30.56,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 30.64,
+      "end": 30.72,
+      "censor": false
+    },
+    {
+      "word": "MOTHER-",
+      "start": 30.88,
+      "end": 31.115,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 31.115,
+      "end": 31.44,
+      "censor": true,
+      "len": 6
+    },
+    {
+      "word": "mind?!",
+      "start": 31.6,
+      "end": 32.16,
+      "censor": false
+    },
+    {
+      "word": "Skipping",
+      "start": 32.32,
+      "end": 32.48,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 32.56,
+      "end": 32.64,
+      "censor": false
+    },
+    {
+      "word": "$6",
+      "start": 32.72,
+      "end": 33.2,
+      "censor": false
+    },
+    {
+      "word": "latte",
+      "start": 33.28,
+      "end": 33.6,
+      "censor": false
+    },
+    {
+      "word": "isn't",
+      "start": 33.68,
+      "end": 33.84,
+      "censor": false
+    },
+    {
+      "word": "gonna",
+      "start": 33.88,
+      "end": 34.08,
+      "censor": false
+    },
+    {
+      "word": "save",
+      "start": 34.2,
+      "end": 34.32,
+      "censor": false
+    },
+    {
+      "word": "my",
+      "start": 34.4,
+      "end": 34.48,
+      "censor": false
+    },
+    {
+      "word": "ass",
+      "start": 34.64,
+      "end": 34.8,
+      "censor": false
+    },
+    {
+      "word": "$85,000",
+      "start": 34.92,
+      "end": 36.24,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 36.28,
+      "end": 36.32,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 36.48,
+      "end": 36.56,
+      "censor": false
+    },
+    {
+      "word": "down",
+      "start": 36.64,
+      "end": 36.72,
+      "censor": false
+    },
+    {
+      "word": "payment!",
+      "start": 37.12,
+      "end": 37.531,
+      "censor": false
+    },
+    {
+      "word": "Wait",
+      "start": 37.6,
+      "end": 38.0,
+      "censor": false
+    },
+    {
+      "word": "it",
+      "start": 38.053,
+      "end": 38.16,
+      "censor": false
+    },
+    {
+      "word": "gets",
+      "start": 38.32,
+      "end": 38.48,
+      "censor": false
+    },
+    {
+      "word": "way",
+      "start": 38.56,
+      "end": 38.8,
+      "censor": false
+    },
+    {
+      "word": "worse!",
+      "start": 38.88,
+      "end": 39.48,
+      "censor": false
+    },
+    {
+      "word": "Look",
+      "start": 39.52,
+      "end": 39.6,
+      "censor": false
+    },
+    {
+      "word": "at",
+      "start": 39.64,
+      "end": 39.68,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 39.76,
+      "end": 39.84,
+      "censor": false
+    },
+    {
+      "word": "mortgage",
+      "start": 39.92,
+      "end": 40.24,
+      "censor": false
+    },
+    {
+      "word": "math",
+      "start": 40.36,
+      "end": 40.48,
+      "censor": false
+    },
+    {
+      "word": "banks",
+      "start": 40.56,
+      "end": 40.8,
+      "censor": false
+    },
+    {
+      "word": "hope",
+      "start": 40.88,
+      "end": 40.96,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 41.08,
+      "end": 41.2,
+      "censor": false
+    },
+    {
+      "word": "dumbass",
+      "start": 41.24,
+      "end": 41.68,
+      "censor": false
+    },
+    {
+      "word": "never",
+      "start": 41.76,
+      "end": 42.0,
+      "censor": false
+    },
+    {
+      "word": "calculates!",
+      "start": 42.08,
+      "end": 43.0,
+      "censor": false
+    },
+    {
+      "word": "Say",
+      "start": 43.04,
+      "end": 43.2,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 43.28,
+      "end": 43.36,
+      "censor": false
+    },
+    {
+      "word": "buy",
+      "start": 43.44,
+      "end": 43.52,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 43.68,
+      "end": 43.72,
+      "censor": false
+    },
+    {
+      "word": "$420,000",
+      "start": 43.76,
+      "end": 45.04,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 45.12,
+      "end": 45.36,
+      "censor": false
+    },
+    {
+      "word": "on",
+      "start": 45.4,
+      "end": 45.44,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 45.68,
+      "end": 45.707,
+      "censor": false
+    },
+    {
+      "word": "30-YEAR",
+      "start": 45.733,
+      "end": 46.16,
+      "censor": false
+    },
+    {
+      "word": "loan",
+      "start": 46.28,
+      "end": 46.4,
+      "censor": false
+    },
+    {
+      "word": "at",
+      "start": 46.52,
+      "end": 46.64,
+      "censor": false
+    },
+    {
+      "word": "6.5%",
+      "start": 46.76,
+      "end": 47.68,
+      "censor": false
+    },
+    {
+      "word": "interest.",
+      "start": 48.04,
+      "end": 48.44,
+      "censor": false
+    },
+    {
+      "word": "You",
+      "start": 48.48,
+      "end": 48.56,
+      "censor": false
+    },
+    {
+      "word": "think",
+      "start": 48.64,
+      "end": 48.72,
+      "censor": false
+    },
+    {
+      "word": "you're",
+      "start": 48.773,
+      "end": 48.88,
+      "censor": false
+    },
+    {
+      "word": "paying",
+      "start": 48.92,
+      "end": 49.12,
+      "censor": false
+    },
+    {
+      "word": "$420,000?",
+      "start": 49.2,
+      "end": 50.6,
+      "censor": false
+    },
+    {
+      "word": "Hell",
+      "start": 50.64,
+      "end": 50.88,
+      "censor": false
+    },
+    {
+      "word": "no!",
+      "start": 50.96,
+      "end": 51.45,
+      "censor": false
+    },
+    {
+      "word": "By",
+      "start": 51.51,
+      "end": 51.52,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 51.6,
+      "end": 51.68,
+      "censor": false
+    },
+    {
+      "word": "time",
+      "start": 51.76,
+      "end": 51.92,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 52.0,
+      "end": 52.08,
+      "censor": false
+    },
+    {
+      "word": "pay",
+      "start": 52.16,
+      "end": 52.24,
+      "censor": false
+    },
+    {
+      "word": "that",
+      "start": 52.32,
+      "end": 52.48,
+      "censor": false
+    },
+    {
+      "word": "loan",
+      "start": 52.6,
+      "end": 52.72,
+      "censor": false
+    },
+    {
+      "word": "off,",
+      "start": 52.88,
+      "end": 53.08,
+      "censor": false
+    },
+    {
+      "word": "you've",
+      "start": 53.12,
+      "end": 53.28,
+      "censor": false
+    },
+    {
+      "word": "handed",
+      "start": 53.36,
+      "end": 53.52,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 53.6,
+      "end": 53.68,
+      "censor": false
+    },
+    {
+      "word": "bank",
+      "start": 53.8,
+      "end": 53.92,
+      "censor": false
+    },
+    {
+      "word": "over",
+      "start": 54.0,
+      "end": 54.32,
+      "censor": false
+    },
+    {
+      "word": "$900,000!",
+      "start": 54.4,
+      "end": 56.533,
+      "censor": false
+    },
+    {
+      "word": "Almost",
+      "start": 56.667,
+      "end": 56.8,
+      "censor": false
+    },
+    {
+      "word": "HALF",
+      "start": 56.88,
+      "end": 57.08,
+      "censor": false
+    },
+    {
+      "word": "A",
+      "start": 57.12,
+      "end": 57.16,
+      "censor": false
+    },
+    {
+      "word": "MILLION",
+      "start": 57.2,
+      "end": 57.52,
+      "censor": false
+    },
+    {
+      "word": "dollars",
+      "start": 57.6,
+      "end": 57.84,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 57.96,
+      "end": 58.08,
+      "censor": false
+    },
+    {
+      "word": "pure",
+      "start": 58.2,
+      "end": 58.32,
+      "censor": false
+    },
+    {
+      "word": "interest",
+      "start": 58.4,
+      "end": 58.96,
+      "censor": false
+    },
+    {
+      "word": "just",
+      "start": 59.04,
+      "end": 59.12,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 59.2,
+      "end": 59.28,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 59.36,
+      "end": 59.44,
+      "censor": false
+    },
+    {
+      "word": "privilege",
+      "start": 59.56,
+      "end": 59.84,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 59.96,
+      "end": 60.08,
+      "censor": false
+    },
+    {
+      "word": "borrowing",
+      "start": 60.2,
+      "end": 60.48,
+      "censor": false
+    },
+    {
+      "word": "their",
+      "start": 60.6,
+      "end": 60.72,
+      "censor": false
+    },
+    {
+      "word": "money!",
+      "start": 61.0,
+      "end": 61.307,
+      "censor": false
+    },
+    {
+      "word": "What",
+      "start": 61.333,
+      "end": 61.36,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 61.6,
+      "end": 61.76,
+      "censor": false
+    },
+    {
+      "word": "total",
+      "start": 61.92,
+      "end": 62.08,
+      "censor": false
+    },
+    {
+      "word": "dick",
+      "start": 62.12,
+      "end": 62.32,
+      "censor": false
+    },
+    {
+      "word": "move!",
+      "start": 62.4,
+      "end": 63.05,
+      "censor": false
+    },
+    {
+      "word": "And",
+      "start": 63.12,
+      "end": 63.2,
+      "censor": false
+    },
+    {
+      "word": "while",
+      "start": 63.32,
+      "end": 63.44,
+      "censor": false
+    },
+    {
+      "word": "you're",
+      "start": 63.48,
+      "end": 63.68,
+      "censor": false
+    },
+    {
+      "word": "busting",
+      "start": 63.76,
+      "end": 64.08,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 64.16,
+      "end": 64.24,
+      "censor": false
+    },
+    {
+      "word": "ass",
+      "start": 64.36,
+      "end": 64.48,
+      "censor": false
+    },
+    {
+      "word": "saving",
+      "start": 64.68,
+      "end": 64.88,
+      "censor": false
+    },
+    {
+      "word": "pennies,",
+      "start": 64.92,
+      "end": 65.493,
+      "censor": false
+    },
+    {
+      "word": "guess",
+      "start": 65.547,
+      "end": 65.6,
+      "censor": false
+    },
+    {
+      "word": "who's",
+      "start": 65.68,
+      "end": 65.8,
+      "censor": false
+    },
+    {
+      "word": "outbidding",
+      "start": 65.84,
+      "end": 66.24,
+      "censor": false
+    },
+    {
+      "word": "you?",
+      "start": 66.32,
+      "end": 66.76,
+      "censor": false
+    },
+    {
+      "word": "Wall",
+      "start": 66.8,
+      "end": 67.04,
+      "censor": false
+    },
+    {
+      "word": "Street",
+      "start": 67.12,
+      "end": 67.28,
+      "censor": false
+    },
+    {
+      "word": "investors",
+      "start": 67.48,
+      "end": 67.84,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 67.92,
+      "end": 68.0,
+      "censor": false
+    },
+    {
+      "word": "corporate",
+      "start": 68.08,
+      "end": 68.4,
+      "censor": false
+    },
+    {
+      "word": "landlords",
+      "start": 68.52,
+      "end": 68.96,
+      "censor": false
+    },
+    {
+      "word": "paying",
+      "start": 69.04,
+      "end": 69.36,
+      "censor": false
+    },
+    {
+      "word": "ALL",
+      "start": 69.44,
+      "end": 69.76,
+      "censor": false
+    },
+    {
+      "word": "CASH!",
+      "start": 69.84,
+      "end": 70.64,
+      "censor": false
+    },
+    {
+      "word": "They",
+      "start": 70.72,
+      "end": 70.8,
+      "censor": false
+    },
+    {
+      "word": "swoop",
+      "start": 70.88,
+      "end": 71.12,
+      "censor": false
+    },
+    {
+      "word": "in,",
+      "start": 71.2,
+      "end": 71.56,
+      "censor": false
+    },
+    {
+      "word": "buy",
+      "start": 71.6,
+      "end": 71.68,
+      "censor": false
+    },
+    {
+      "word": "up",
+      "start": 71.76,
+      "end": 71.92,
+      "censor": false
+    },
+    {
+      "word": "starter",
+      "start": 72.0,
+      "end": 72.24,
+      "censor": false
+    },
+    {
+      "word": "homes",
+      "start": 72.36,
+      "end": 72.48,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 72.56,
+      "end": 72.64,
+      "censor": false
+    },
+    {
+      "word": "bulk,",
+      "start": 72.88,
+      "end": 73.16,
+      "censor": false
+    },
+    {
+      "word": "slap",
+      "start": 73.2,
+      "end": 73.44,
+      "censor": false
+    },
+    {
+      "word": "cheap",
+      "start": 73.52,
+      "end": 73.76,
+      "censor": false
+    },
+    {
+      "word": "gray",
+      "start": 73.88,
+      "end": 74.0,
+      "censor": false
+    },
+    {
+      "word": "paint",
+      "start": 74.12,
+      "end": 74.24,
+      "censor": false
+    },
+    {
+      "word": "on",
+      "start": 74.28,
+      "end": 74.32,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 74.36,
+      "end": 74.4,
+      "censor": false
+    },
+    {
+      "word": "walls,",
+      "start": 74.48,
+      "end": 74.933,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 74.987,
+      "end": 75.04,
+      "censor": false
+    },
+    {
+      "word": "rent",
+      "start": 75.12,
+      "end": 75.28,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 75.36,
+      "end": 75.44,
+      "censor": false
+    },
+    {
+      "word": "own",
+      "start": 75.56,
+      "end": 75.68,
+      "censor": false
+    },
+    {
+      "word": "neighborhood",
+      "start": 75.84,
+      "end": 76.16,
+      "censor": false
+    },
+    {
+      "word": "back",
+      "start": 76.24,
+      "end": 76.4,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 76.44,
+      "end": 76.48,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 76.56,
+      "end": 76.64,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 76.76,
+      "end": 76.88,
+      "censor": false
+    },
+    {
+      "word": "$2,600",
+      "start": 76.96,
+      "end": 78.32,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 78.4,
+      "end": 78.56,
+      "censor": false
+    },
+    {
+      "word": "month!",
+      "start": 78.84,
+      "end": 79.133,
+      "censor": false
+    },
+    {
+      "word": "You're",
+      "start": 79.2,
+      "end": 79.44,
+      "censor": false
+    },
+    {
+      "word": "literally",
+      "start": 79.56,
+      "end": 79.92,
+      "censor": false
+    },
+    {
+      "word": "paying",
+      "start": 80.0,
+      "end": 80.32,
+      "censor": false
+    },
+    {
+      "word": "someone",
+      "start": 80.4,
+      "end": 80.64,
+      "censor": false
+    },
+    {
+      "word": "else's",
+      "start": 80.72,
+      "end": 81.04,
+      "censor": false
+    },
+    {
+      "word": "mortgage",
+      "start": 81.16,
+      "end": 81.52,
+      "censor": false
+    },
+    {
+      "word": "while",
+      "start": 81.6,
+      "end": 81.68,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 81.76,
+      "end": 81.84,
+      "censor": false
+    },
+    {
+      "word": "bank",
+      "start": 81.92,
+      "end": 82.16,
+      "censor": false
+    },
+    {
+      "word": "tells",
+      "start": 82.2,
+      "end": 82.4,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 82.48,
+      "end": 82.56,
+      "censor": false
+    },
+    {
+      "word": "you're",
+      "start": 82.613,
+      "end": 82.72,
+      "censor": false
+    },
+    {
+      "word": "too",
+      "start": 82.84,
+      "end": 82.96,
+      "censor": false
+    },
+    {
+      "word": "risky",
+      "start": 83.04,
+      "end": 83.44,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 83.48,
+      "end": 83.52,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 83.68,
+      "end": 83.72,
+      "censor": false
+    },
+    {
+      "word": "$1,900",
+      "start": 83.76,
+      "end": 85.12,
+      "censor": false
+    },
+    {
+      "word": "loan!",
+      "start": 85.4,
+      "end": 85.72,
+      "censor": false
+    },
+    {
+      "word": "That",
+      "start": 85.76,
+      "end": 85.84,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 86.0,
+      "end": 86.16,
+      "censor": false
+    },
+    {
+      "word": "absolute",
+      "start": 86.24,
+      "end": 86.8,
+      "censor": false
+    },
+    {
+      "word": "bullshit!",
+      "start": 86.88,
+      "end": 87.76,
+      "censor": false
+    },
+    {
+      "word": "So",
+      "start": 87.829,
+      "end": 87.84,
+      "censor": false
+    },
+    {
+      "word": "don't",
+      "start": 87.88,
+      "end": 88.0,
+      "censor": false
+    },
+    {
+      "word": "just",
+      "start": 88.08,
+      "end": 88.32,
+      "censor": false
+    },
+    {
+      "word": "sit",
+      "start": 88.4,
+      "end": 88.48,
+      "censor": false
+    },
+    {
+      "word": "there",
+      "start": 88.56,
+      "end": 88.72,
+      "censor": false
+    },
+    {
+      "word": "getting",
+      "start": 88.88,
+      "end": 89.04,
+      "censor": false
+    },
+    {
+      "word": "screwed!",
+      "start": 89.12,
+      "end": 89.8,
+      "censor": false
+    },
+    {
+      "word": "Here's",
+      "start": 89.84,
+      "end": 90.16,
+      "censor": false
+    },
+    {
+      "word": "3",
+      "start": 90.24,
+      "end": 90.56,
+      "censor": false
+    },
+    {
+      "word": "real",
+      "start": 90.64,
+      "end": 90.88,
+      "censor": false
+    },
+    {
+      "word": "moves",
+      "start": 91.0,
+      "end": 91.12,
+      "censor": false
+    },
+    {
+      "word": "that",
+      "start": 91.2,
+      "end": 91.36,
+      "censor": false
+    },
+    {
+      "word": "actually",
+      "start": 91.44,
+      "end": 91.84,
+      "censor": false
+    },
+    {
+      "word": "fight",
+      "start": 91.92,
+      "end": 92.08,
+      "censor": false
+    },
+    {
+      "word": "back!",
+      "start": 92.16,
+      "end": 92.84,
+      "censor": false
+    },
+    {
+      "word": "1:",
+      "start": 92.88,
+      "end": 93.4,
+      "censor": false
+    },
+    {
+      "word": "look",
+      "start": 93.44,
+      "end": 93.52,
+      "censor": false
+    },
+    {
+      "word": "up",
+      "start": 93.6,
+      "end": 93.68,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 93.76,
+      "end": 93.84,
+      "censor": false
+    },
+    {
+      "word": "state's",
+      "start": 93.92,
+      "end": 94.32,
+      "censor": false
+    },
+    {
+      "word": "first-time",
+      "start": 94.44,
+      "end": 94.88,
+      "censor": false
+    },
+    {
+      "word": "homebuyer",
+      "start": 95.0,
+      "end": 95.36,
+      "censor": false
+    },
+    {
+      "word": "grants",
+      "start": 95.44,
+      "end": 95.92,
+      "censor": false
+    },
+    {
+      "word": "tons",
+      "start": 96.0,
+      "end": 96.24,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 96.32,
+      "end": 96.4,
+      "censor": false
+    },
+    {
+      "word": "states",
+      "start": 96.48,
+      "end": 96.72,
+      "censor": false
+    },
+    {
+      "word": "hand",
+      "start": 96.8,
+      "end": 96.88,
+      "censor": false
+    },
+    {
+      "word": "out",
+      "start": 97.0,
+      "end": 97.12,
+      "censor": false
+    },
+    {
+      "word": "$10,000",
+      "start": 97.24,
+      "end": 97.76,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 97.84,
+      "end": 97.92,
+      "censor": false
+    },
+    {
+      "word": "$25,000",
+      "start": 98.0,
+      "end": 99.2,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 99.28,
+      "end": 99.44,
+      "censor": false
+    },
+    {
+      "word": "down-payment",
+      "start": 99.56,
+      "end": 99.92,
+      "censor": false
+    },
+    {
+      "word": "assistance",
+      "start": 100.04,
+      "end": 100.48,
+      "censor": false
+    },
+    {
+      "word": "that",
+      "start": 100.6,
+      "end": 100.72,
+      "censor": false
+    },
+    {
+      "word": "nobody",
+      "start": 100.76,
+      "end": 101.12,
+      "censor": false
+    },
+    {
+      "word": "claims!",
+      "start": 101.52,
+      "end": 101.96,
+      "censor": false
+    },
+    {
+      "word": "2:",
+      "start": 102.0,
+      "end": 102.52,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 102.56,
+      "end": 102.64,
+      "censor": false
+    },
+    {
+      "word": "do",
+      "start": 102.72,
+      "end": 102.96,
+      "censor": false
+    },
+    {
+      "word": "NOT",
+      "start": 103.04,
+      "end": 103.28,
+      "censor": false
+    },
+    {
+      "word": "need",
+      "start": 103.36,
+      "end": 103.6,
+      "censor": false
+    },
+    {
+      "word": "20%",
+      "start": 103.68,
+      "end": 104.32,
+      "censor": false
+    },
+    {
+      "word": "down",
+      "start": 104.56,
+      "end": 104.8,
+      "censor": false
+    },
+    {
+      "word": "an",
+      "start": 104.88,
+      "end": 105.04,
+      "censor": false
+    },
+    {
+      "word": "FHA",
+      "start": 105.2,
+      "end": 105.6,
+      "censor": false
+    },
+    {
+      "word": "loan",
+      "start": 105.72,
+      "end": 105.84,
+      "censor": false
+    },
+    {
+      "word": "gets",
+      "start": 105.92,
+      "end": 106.0,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 106.08,
+      "end": 106.16,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 106.24,
+      "end": 106.32,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 106.44,
+      "end": 106.56,
+      "censor": false
+    },
+    {
+      "word": "3.5%!",
+      "start": 106.64,
+      "end": 108.24,
+      "censor": false
+    },
+    {
+      "word": "3:",
+      "start": 108.32,
+      "end": 108.92,
+      "censor": false
+    },
+    {
+      "word": "if",
+      "start": 108.96,
+      "end": 109.04,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 109.12,
+      "end": 109.2,
+      "censor": false
+    },
+    {
+      "word": "already",
+      "start": 109.4,
+      "end": 109.6,
+      "censor": false
+    },
+    {
+      "word": "own",
+      "start": 109.64,
+      "end": 109.68,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 109.84,
+      "end": 110.0,
+      "censor": false
+    },
+    {
+      "word": "home,",
+      "start": 110.16,
+      "end": 110.36,
+      "censor": false
+    },
+    {
+      "word": "split",
+      "start": 110.4,
+      "end": 110.64,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 110.72,
+      "end": 110.8,
+      "censor": false
+    },
+    {
+      "word": "mortgage",
+      "start": 110.88,
+      "end": 111.12,
+      "censor": false
+    },
+    {
+      "word": "into",
+      "start": 111.2,
+      "end": 111.52,
+      "censor": false
+    },
+    {
+      "word": "bi-weekly",
+      "start": 111.6,
+      "end": 112.08,
+      "censor": false
+    },
+    {
+      "word": "payments",
+      "start": 112.4,
+      "end": 112.72,
+      "censor": false
+    },
+    {
+      "word": "you'll",
+      "start": 112.74,
+      "end": 112.88,
+      "censor": false
+    },
+    {
+      "word": "shave",
+      "start": 112.96,
+      "end": 113.12,
+      "censor": false
+    },
+    {
+      "word": "almost",
+      "start": 113.2,
+      "end": 113.6,
+      "censor": false
+    },
+    {
+      "word": "5 YEARS",
+      "start": 113.68,
+      "end": 114.24,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 114.32,
+      "end": 114.56,
+      "censor": false
+    },
+    {
+      "word": "tens",
+      "start": 114.6,
+      "end": 114.8,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 114.88,
+      "end": 115.04,
+      "censor": false
+    },
+    {
+      "word": "thousands",
+      "start": 115.08,
+      "end": 115.44,
+      "censor": false
+    },
+    {
+      "word": "of",
+      "start": 115.52,
+      "end": 115.6,
+      "censor": false
+    },
+    {
+      "word": "dollars",
+      "start": 115.72,
+      "end": 116.0,
+      "censor": false
+    },
+    {
+      "word": "off",
+      "start": 116.04,
+      "end": 116.08,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 116.16,
+      "end": 116.24,
+      "censor": false
+    },
+    {
+      "word": "bank's",
+      "start": 116.32,
+      "end": 116.56,
+      "censor": false
+    },
+    {
+      "word": "interest!",
+      "start": 116.92,
+      "end": 117.32,
+      "censor": false
+    },
+    {
+      "word": "Drop",
+      "start": 117.44,
+      "end": 117.68,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 117.76,
+      "end": 117.92,
+      "censor": false
+    },
+    {
+      "word": "state",
+      "start": 118.0,
+      "end": 118.24,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 118.28,
+      "end": 118.32,
+      "censor": false
+    },
+    {
+      "word": "what",
+      "start": 118.4,
+      "end": 118.48,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 118.64,
+      "end": 118.68,
+      "censor": false
+    },
+    {
+      "word": "basic",
+      "start": 118.72,
+      "end": 119.04,
+      "censor": false
+    },
+    {
+      "word": "house",
+      "start": 119.16,
+      "end": 119.28,
+      "censor": false
+    },
+    {
+      "word": "costs",
+      "start": 119.36,
+      "end": 119.6,
+      "censor": false
+    },
+    {
+      "word": "near",
+      "start": 119.72,
+      "end": 119.84,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 119.92,
+      "end": 120.0,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 120.04,
+      "end": 120.08,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 120.12,
+      "end": 120.16,
+      "censor": false
+    },
+    {
+      "word": "comments",
+      "start": 120.24,
+      "end": 120.88,
+      "censor": false
+    },
+    {
+      "word": "let's",
+      "start": 120.92,
+      "end": 121.04,
+      "censor": false
+    },
+    {
+      "word": "see",
+      "start": 121.12,
+      "end": 121.2,
+      "censor": false
+    },
+    {
+      "word": "who's",
+      "start": 121.24,
+      "end": 121.36,
+      "censor": false
+    },
+    {
+      "word": "getting",
+      "start": 121.44,
+      "end": 121.68,
+      "censor": false
+    },
+    {
+      "word": "ripped",
+      "start": 121.76,
+      "end": 121.92,
+      "censor": false
+    },
+    {
+      "word": "off",
+      "start": 122.0,
+      "end": 122.08,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 122.16,
+      "end": 122.32,
+      "censor": false
+    },
+    {
+      "word": "worst!",
+      "start": 122.4,
+      "end": 123.08,
+      "censor": false
+    },
+    {
+      "word": "Follow",
+      "start": 123.12,
+      "end": 123.36,
+      "censor": false
+    },
+    {
+      "word": "Mr.",
+      "start": 123.4,
+      "end": 123.6,
+      "censor": false
+    },
+    {
+      "word": "Nut",
+      "start": 123.68,
+      "end": 123.76,
+      "censor": false
+    },
+    {
+      "word": "Explains",
+      "start": 123.84,
+      "end": 124.48,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 124.54,
+      "end": 124.72,
+      "censor": false
+    },
+    {
+      "word": "stop",
+      "start": 124.8,
+      "end": 125.04,
+      "censor": false
+    },
+    {
+      "word": "letting",
+      "start": 125.12,
+      "end": 125.28,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 125.36,
+      "end": 125.44,
+      "censor": false
+    },
+    {
+      "word": "banks",
+      "start": 125.64,
+      "end": 125.84,
+      "censor": false
+    },
+    {
+      "word": "play",
+      "start": 125.92,
+      "end": 126.08,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 126.16,
+      "end": 126.24,
+      "censor": false
+    },
+    {
+      "word": "like",
+      "start": 126.32,
+      "end": 126.4,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 126.64,
+      "end": 126.68,
+      "censor": false
+    },
+    {
+      "word": "fool!",
+      "start": 126.72,
+      "end": 127.36,
+      "censor": false
+    }
+  ]
+}

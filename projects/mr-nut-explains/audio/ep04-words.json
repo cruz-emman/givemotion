@@ -1,0 +1,919 @@
+{
+  "duration": 50.6,
+  "bleeps": [
+    {
+      "start": 4.48,
+      "end": 4.83
+    },
+    {
+      "start": 8.117,
+      "end": 8.75
+    },
+    {
+      "start": 13.12,
+      "end": 13.31
+    },
+    {
+      "start": 33.54,
+      "end": 33.79
+    },
+    {
+      "start": 42.267,
+      "end": 42.51
+    },
+    {
+      "start": 49.04,
+      "end": 49.39
+    }
+  ],
+  "words": [
+    {
+      "word": "HEY!",
+      "start": 0.08,
+      "end": 0.44,
+      "censor": false
+    },
+    {
+      "word": "STOP",
+      "start": 0.56,
+      "end": 0.8,
+      "censor": false
+    },
+    {
+      "word": "SCROLLING!",
+      "start": 0.88,
+      "end": 1.68,
+      "censor": false
+    },
+    {
+      "word": "Did",
+      "start": 1.92,
+      "end": 2.0,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 2.08,
+      "end": 2.16,
+      "censor": false
+    },
+    {
+      "word": "mom",
+      "start": 2.24,
+      "end": 2.32,
+      "censor": false
+    },
+    {
+      "word": "scream",
+      "start": 2.4,
+      "end": 2.72,
+      "censor": false
+    },
+    {
+      "word": "at",
+      "start": 2.8,
+      "end": 2.88,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 2.92,
+      "end": 2.96,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 3.04,
+      "end": 3.12,
+      "censor": false
+    },
+    {
+      "word": "turn",
+      "start": 3.2,
+      "end": 3.28,
+      "censor": false
+    },
+    {
+      "word": "on",
+      "start": 3.36,
+      "end": 3.44,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 3.48,
+      "end": 3.52,
+      "censor": false
+    },
+    {
+      "word": "lamp",
+      "start": 3.6,
+      "end": 3.76,
+      "censor": false
+    },
+    {
+      "word": "before",
+      "start": 3.84,
+      "end": 4.08,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 4.12,
+      "end": 4.16,
+      "censor": false
+    },
+    {
+      "word": "go",
+      "start": 4.28,
+      "end": 4.4,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 4.48,
+      "end": 4.8,
+      "censor": true,
+      "len": 7
+    },
+    {
+      "word": "blind?!",
+      "start": 5.04,
+      "end": 5.6,
+      "censor": false
+    },
+    {
+      "word": "It",
+      "start": 5.64,
+      "end": 5.68,
+      "censor": false
+    },
+    {
+      "word": "is",
+      "start": 5.8,
+      "end": 5.92,
+      "censor": false
+    },
+    {
+      "word": "2026!",
+      "start": 6.08,
+      "end": 7.383,
+      "censor": false
+    },
+    {
+      "word": "You",
+      "start": 7.497,
+      "end": 7.52,
+      "censor": false
+    },
+    {
+      "word": "MOTHER-",
+      "start": 7.68,
+      "end": 8.117,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 8.117,
+      "end": 8.72,
+      "censor": true,
+      "len": 6
+    },
+    {
+      "word": "Reading",
+      "start": 8.84,
+      "end": 8.96,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 9.04,
+      "end": 9.12,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 9.173,
+      "end": 9.227,
+      "censor": false
+    },
+    {
+      "word": "dark",
+      "start": 9.28,
+      "end": 9.44,
+      "censor": false
+    },
+    {
+      "word": "does",
+      "start": 9.52,
+      "end": 9.76,
+      "censor": false
+    },
+    {
+      "word": "NOT",
+      "start": 9.92,
+      "end": 10.08,
+      "censor": false
+    },
+    {
+      "word": "permanently",
+      "start": 10.16,
+      "end": 10.56,
+      "censor": false
+    },
+    {
+      "word": "ruin",
+      "start": 10.64,
+      "end": 10.8,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 10.88,
+      "end": 10.96,
+      "censor": false
+    },
+    {
+      "word": "eyes!",
+      "start": 11.04,
+      "end": 11.68,
+      "censor": false
+    },
+    {
+      "word": "Seriously...",
+      "start": 12.0,
+      "end": 12.8,
+      "censor": false
+    },
+    {
+      "word": "who",
+      "start": 12.88,
+      "end": 12.96,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 13.0,
+      "end": 13.04,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 13.12,
+      "end": 13.28,
+      "censor": true,
+      "len": 4
+    },
+    {
+      "word": "started",
+      "start": 13.36,
+      "end": 13.76,
+      "censor": false
+    },
+    {
+      "word": "this",
+      "start": 13.84,
+      "end": 13.92,
+      "censor": false
+    },
+    {
+      "word": "lie?",
+      "start": 14.0,
+      "end": 14.64,
+      "censor": false
+    },
+    {
+      "word": "Your",
+      "start": 14.76,
+      "end": 14.88,
+      "censor": false
+    },
+    {
+      "word": "eye",
+      "start": 14.96,
+      "end": 15.12,
+      "censor": false
+    },
+    {
+      "word": "isn't",
+      "start": 15.2,
+      "end": 15.4,
+      "censor": false
+    },
+    {
+      "word": "a",
+      "start": 15.44,
+      "end": 15.52,
+      "censor": false
+    },
+    {
+      "word": "cheap",
+      "start": 15.6,
+      "end": 15.76,
+      "censor": false
+    },
+    {
+      "word": "camera",
+      "start": 15.84,
+      "end": 16.24,
+      "censor": false
+    },
+    {
+      "word": "from",
+      "start": 16.32,
+      "end": 16.4,
+      "censor": false
+    },
+    {
+      "word": "1995!",
+      "start": 16.48,
+      "end": 17.84,
+      "censor": false
+    },
+    {
+      "word": "In",
+      "start": 17.92,
+      "end": 18.0,
+      "censor": false
+    },
+    {
+      "word": "low",
+      "start": 18.08,
+      "end": 18.24,
+      "censor": false
+    },
+    {
+      "word": "light,",
+      "start": 18.32,
+      "end": 18.72,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 18.8,
+      "end": 18.88,
+      "censor": false
+    },
+    {
+      "word": "pupil",
+      "start": 18.96,
+      "end": 19.2,
+      "censor": false
+    },
+    {
+      "word": "just",
+      "start": 19.28,
+      "end": 19.44,
+      "censor": false
+    },
+    {
+      "word": "opens",
+      "start": 19.52,
+      "end": 19.84,
+      "censor": false
+    },
+    {
+      "word": "wider",
+      "start": 20.0,
+      "end": 20.32,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 20.4,
+      "end": 20.48,
+      "censor": false
+    },
+    {
+      "word": "let",
+      "start": 20.56,
+      "end": 20.64,
+      "censor": false
+    },
+    {
+      "word": "more",
+      "start": 20.72,
+      "end": 20.8,
+      "censor": false
+    },
+    {
+      "word": "light",
+      "start": 20.88,
+      "end": 21.12,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 21.2,
+      "end": 21.28,
+      "censor": false
+    },
+    {
+      "word": "0",
+      "start": 21.68,
+      "end": 22.0,
+      "censor": false
+    },
+    {
+      "word": "permanent",
+      "start": 22.08,
+      "end": 22.4,
+      "censor": false
+    },
+    {
+      "word": "damage!",
+      "start": 22.48,
+      "end": 23.16,
+      "censor": false
+    },
+    {
+      "word": "Wanna",
+      "start": 23.429,
+      "end": 23.6,
+      "censor": false
+    },
+    {
+      "word": "know",
+      "start": 23.64,
+      "end": 23.68,
+      "censor": false
+    },
+    {
+      "word": "what",
+      "start": 23.8,
+      "end": 23.92,
+      "censor": false
+    },
+    {
+      "word": "ACTUALLY",
+      "start": 24.08,
+      "end": 24.4,
+      "censor": false
+    },
+    {
+      "word": "happens?",
+      "start": 24.56,
+      "end": 25.28,
+      "censor": false
+    },
+    {
+      "word": "Your",
+      "start": 25.36,
+      "end": 25.44,
+      "censor": false
+    },
+    {
+      "word": "eyes",
+      "start": 25.52,
+      "end": 25.76,
+      "censor": false
+    },
+    {
+      "word": "blink",
+      "start": 25.84,
+      "end": 26.16,
+      "censor": false
+    },
+    {
+      "word": "less,",
+      "start": 26.24,
+      "end": 26.64,
+      "censor": false
+    },
+    {
+      "word": "dry",
+      "start": 26.8,
+      "end": 26.96,
+      "censor": false
+    },
+    {
+      "word": "out,",
+      "start": 27.04,
+      "end": 27.28,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 27.32,
+      "end": 27.36,
+      "censor": false
+    },
+    {
+      "word": "get",
+      "start": 27.44,
+      "end": 27.6,
+      "censor": false
+    },
+    {
+      "word": "temporary",
+      "start": 27.88,
+      "end": 28.16,
+      "censor": false
+    },
+    {
+      "word": "eye",
+      "start": 28.24,
+      "end": 28.4,
+      "censor": false
+    },
+    {
+      "word": "strain!",
+      "start": 28.48,
+      "end": 29.2,
+      "censor": false
+    },
+    {
+      "word": "It",
+      "start": 29.28,
+      "end": 29.36,
+      "censor": false
+    },
+    {
+      "word": "feels",
+      "start": 29.4,
+      "end": 29.6,
+      "censor": false
+    },
+    {
+      "word": "tired",
+      "start": 29.68,
+      "end": 30.0,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 30.08,
+      "end": 30.16,
+      "censor": false
+    },
+    {
+      "word": "10",
+      "start": 30.24,
+      "end": 30.4,
+      "censor": false
+    },
+    {
+      "word": "minutes,",
+      "start": 30.56,
+      "end": 30.88,
+      "censor": false
+    },
+    {
+      "word": "then",
+      "start": 30.96,
+      "end": 31.04,
+      "censor": false
+    },
+    {
+      "word": "goes",
+      "start": 31.08,
+      "end": 31.28,
+      "censor": false
+    },
+    {
+      "word": "right",
+      "start": 31.36,
+      "end": 31.52,
+      "censor": false
+    },
+    {
+      "word": "back",
+      "start": 31.6,
+      "end": 31.76,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 31.8,
+      "end": 31.84,
+      "censor": false
+    },
+    {
+      "word": "100%",
+      "start": 31.92,
+      "end": 32.56,
+      "censor": false
+    },
+    {
+      "word": "normal,",
+      "start": 32.64,
+      "end": 33.04,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 33.08,
+      "end": 33.12,
+      "censor": false
+    },
+    {
+      "word": "DUMB-",
+      "start": 33.36,
+      "end": 33.54,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 33.54,
+      "end": 33.76,
+      "censor": true,
+      "len": 5
+    },
+    {
+      "word": "walnut!",
+      "start": 33.84,
+      "end": 34.24,
+      "censor": false
+    },
+    {
+      "word": "WAIT",
+      "start": 34.72,
+      "end": 34.88,
+      "censor": false
+    },
+    {
+      "word": "A",
+      "start": 34.96,
+      "end": 35.0,
+      "censor": false
+    },
+    {
+      "word": "SECOND",
+      "start": 35.04,
+      "end": 35.36,
+      "censor": false
+    },
+    {
+      "word": "real",
+      "start": 35.6,
+      "end": 35.76,
+      "censor": false
+    },
+    {
+      "word": "tip!",
+      "start": 35.84,
+      "end": 36.32,
+      "censor": false
+    },
+    {
+      "word": "Use",
+      "start": 36.4,
+      "end": 36.56,
+      "censor": false
+    },
+    {
+      "word": "the",
+      "start": 36.64,
+      "end": 36.72,
+      "censor": false
+    },
+    {
+      "word": "20-20-20",
+      "start": 36.8,
+      "end": 37.6,
+      "censor": false
+    },
+    {
+      "word": "rule!",
+      "start": 37.76,
+      "end": 38.32,
+      "censor": false
+    },
+    {
+      "word": "Every",
+      "start": 38.48,
+      "end": 38.64,
+      "censor": false
+    },
+    {
+      "word": "20",
+      "start": 38.72,
+      "end": 38.8,
+      "censor": false
+    },
+    {
+      "word": "minutes,",
+      "start": 38.88,
+      "end": 39.36,
+      "censor": false
+    },
+    {
+      "word": "look",
+      "start": 39.48,
+      "end": 39.6,
+      "censor": false
+    },
+    {
+      "word": "20",
+      "start": 39.72,
+      "end": 39.84,
+      "censor": false
+    },
+    {
+      "word": "feet",
+      "start": 39.92,
+      "end": 40.08,
+      "censor": false
+    },
+    {
+      "word": "away",
+      "start": 40.24,
+      "end": 40.4,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 40.48,
+      "end": 40.56,
+      "censor": false
+    },
+    {
+      "word": "20",
+      "start": 40.64,
+      "end": 40.88,
+      "censor": false
+    },
+    {
+      "word": "seconds",
+      "start": 40.96,
+      "end": 41.36,
+      "censor": false
+    },
+    {
+      "word": "to",
+      "start": 41.44,
+      "end": 41.52,
+      "censor": false
+    },
+    {
+      "word": "relax",
+      "start": 41.64,
+      "end": 41.92,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 42.04,
+      "end": 42.16,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 42.267,
+      "end": 42.48,
+      "censor": true,
+      "len": 7
+    },
+    {
+      "word": "eye",
+      "start": 42.56,
+      "end": 42.64,
+      "censor": false
+    },
+    {
+      "word": "muscles!",
+      "start": 42.72,
+      "end": 43.36,
+      "censor": false
+    },
+    {
+      "word": "Tag",
+      "start": 43.8,
+      "end": 43.84,
+      "censor": false
+    },
+    {
+      "word": "your",
+      "start": 43.92,
+      "end": 44.0,
+      "censor": false
+    },
+    {
+      "word": "mom",
+      "start": 44.08,
+      "end": 44.24,
+      "censor": false
+    },
+    {
+      "word": "who",
+      "start": 44.32,
+      "end": 44.48,
+      "censor": false
+    },
+    {
+      "word": "still",
+      "start": 44.6,
+      "end": 44.72,
+      "censor": false
+    },
+    {
+      "word": "yells",
+      "start": 44.8,
+      "end": 45.04,
+      "censor": false
+    },
+    {
+      "word": "at",
+      "start": 45.08,
+      "end": 45.12,
+      "censor": false
+    },
+    {
+      "word": "you",
+      "start": 45.2,
+      "end": 45.28,
+      "censor": false
+    },
+    {
+      "word": "for",
+      "start": 45.36,
+      "end": 45.44,
+      "censor": false
+    },
+    {
+      "word": "scrolling",
+      "start": 45.6,
+      "end": 45.84,
+      "censor": false
+    },
+    {
+      "word": "in",
+      "start": 45.92,
+      "end": 46.0,
+      "censor": false
+    },
+    {
+      "word": "bed",
+      "start": 46.08,
+      "end": 46.56,
+      "censor": false
+    },
+    {
+      "word": "and",
+      "start": 46.6,
+      "end": 46.72,
+      "censor": false
+    },
+    {
+      "word": "follow",
+      "start": 46.84,
+      "end": 46.96,
+      "censor": false
+    },
+    {
+      "word": "Mr.",
+      "start": 47.04,
+      "end": 47.2,
+      "censor": false
+    },
+    {
+      "word": "Nut",
+      "start": 47.28,
+      "end": 47.44,
+      "censor": false
+    },
+    {
+      "word": "Explains",
+      "start": 47.6,
+      "end": 48.0,
+      "censor": false
+    },
+    {
+      "word": "before",
+      "start": 48.16,
+      "end": 48.32,
+      "censor": false
+    },
+    {
+      "word": "I",
+      "start": 48.48,
+      "end": 48.533,
+      "censor": false
+    },
+    {
+      "word": "lose",
+      "start": 48.587,
+      "end": 48.64,
+      "censor": false
+    },
+    {
+      "word": "my",
+      "start": 48.72,
+      "end": 48.96,
+      "censor": false
+    },
+    {
+      "word": "$#@%!",
+      "start": 49.04,
+      "end": 49.36,
+      "censor": true,
+      "len": 7
+    },
+    {
+      "word": "mind!",
+      "start": 49.56,
+      "end": 50.0,
+      "censor": false
+    }
+  ]
+}

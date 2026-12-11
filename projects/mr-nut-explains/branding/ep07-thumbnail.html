@@ -1,0 +1,68 @@
+<!doctype html>
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="1">
+<head>
+  <link rel="stylesheet" href="../brand/kit.css">
+  <style>
+    .scene { position: absolute; inset: 0; overflow: hidden; background: #0f172a; }
+    .bg-photo {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0.45; filter: contrast(1.2) saturate(1.25);
+    }
+    .vignette { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.25) 30%, rgba(7, 10, 20, 0.9) 100%); }
+    .grid-safe {
+      position: absolute; top: 400px; left: 44px; right: 44px; height: 1120px;
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    }
+    .top-pill { padding: 12px 34px; font-size: 36px; background: var(--yellow); transform: rotate(-2deg); margin-bottom: 18px; z-index: 4; }
+    .thumb-title {
+      text-align: center; font-size: 114px; line-height: 0.9; font-weight: 900; text-transform: uppercase;
+      color: #ffffff; -webkit-text-stroke: 10px var(--ink); paint-order: stroke fill;
+      text-shadow: 12px 12px 0 var(--ink); margin: 0; transform: rotate(-2deg); z-index: 4;
+    }
+    .thumb-title span { display: block; color: #ffd166; font-size: 132px; }
+    .hero-cluster { position: relative; width: 980px; height: 670px; margin-top: -10px; }
+    .bill-badge {
+      position: absolute; right: 20px; top: 72px; width: 360px; padding: 26px 18px;
+      background: #c92a2a; border: 10px solid var(--ink); border-radius: 28px;
+      box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.55); text-align: center;
+      transform: rotate(9deg); z-index: 2;
+    }
+    .bill-badge strong { display: block; font-size: 98px; line-height: 0.95; color: #ffd166; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; }
+    .bill-badge small { font-size: 34px; font-weight: 900; color: #ffffff; letter-spacing: 0.04em; }
+    .nut-crop { position: absolute; left: -30px; bottom: -30px; width: 680px; height: 640px; overflow: hidden; z-index: 3; }
+    .nut-crop img {
+      position: absolute; left: -45px; top: 18px; width: 860px; height: 860px; object-fit: contain;
+      filter: drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.55));
+    }
+    .bottom-cta {
+      position: absolute; bottom: 240px; left: 84px; right: 84px; padding: 20px 30px;
+      background: #ffd166; color: var(--ink); border: 6px solid var(--ink); border-radius: 24px;
+      box-shadow: 0 12px 0 rgba(0, 0, 0, 0.45); text-align: center; font-size: 42px;
+      font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; z-index: 6;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <img class="bg-photo" src="../assets/ep07/powergrid.jpg" alt="US Power grid">
+    <div class="vignette"></div>
+
+    <div class="grid-safe">
+      <div class="cartoon-badge top-pill">MR. NUT EXPLAINS</div>
+      <h1 class="thumb-title">WHY YOUR BILL<span>EXPLODED!</span></h1>
+
+      <div class="hero-cluster">
+        <div class="bill-badge">
+          <strong>+$50</strong>
+          <small>AI POWER DRAIN</small>
+        </div>
+        <div class="nut-crop">
+          <img src="../assets/anger.png" alt="Angry Mr. Nut">
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-cta">AI DATA CENTERS vs. US GRID!</div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="1">
+<head>
+  <link rel="stylesheet" href="../brand/kit.css">
+  <style>
+    .scene {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #ff4d8d;
+    }
+    .burst {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      width: 2600px;
+      height: 2600px;
+      margin: -1300px 0 0 -1300px;
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(255, 209, 102, 0.28) 0deg 10deg,
+        transparent 10deg 20deg
+      );
+    }
+    .vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, transparent 38%, rgba(89, 13, 34, 0.45) 100%);
+    }
+    .grid-safe {
+      position: absolute;
+      top: 410px;
+      left: 44px;
+      right: 44px;
+      height: 1100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .top-pill {
+      padding: 12px 34px;
+      font-size: 36px;
+      background: var(--yellow);
+      transform: rotate(-2deg);
+      margin-bottom: 18px;
+      z-index: 4;
+    }
+    .thumb-title {
+      text-align: center;
+      font-size: 126px;
+      line-height: 0.9;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #ffffff;
+      -webkit-text-stroke: 10px var(--ink);
+      paint-order: stroke fill;
+      text-shadow: 12px 12px 0 var(--ink);
+      margin: 0;
+      transform: rotate(-2deg);
+      z-index: 4;
+    }
+    .thumb-title span {
+      display: block;
+      color: #ffd166;
+      font-size: 146px;
+    }
+    .hero-cluster {
+      position: relative;
+      width: 980px;
+      height: 670px;
+      margin-top: -10px;
+    }
+    .gum-prop {
+      position: absolute;
+      right: 26px;
+      top: 40px;
+      width: 390px;
+      height: 390px;
+      transform: rotate(8deg);
+      z-index: 2;
+    }
+    .myth-tag {
+      position: absolute;
+      right: 36px;
+      top: 280px;
+      padding: 10px 28px;
+      background: #c92a2a;
+      color: #fff8eb;
+      border: 7px solid var(--ink);
+      border-radius: 18px;
+      box-shadow: 9px 9px 0 var(--ink);
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      transform: rotate(9deg);
+      z-index: 5;
+    }
+    .nut-crop {
+      position: absolute;
+      left: -30px;
+      bottom: -30px;
+      width: 680px;
+      height: 640px;
+      overflow: hidden;
+      z-index: 3;
+    }
+    .nut-crop img {
+      position: absolute;
+      left: -45px;
+      top: 18px;
+      width: 860px;
+      height: 860px;
+      object-fit: contain;
+      filter: drop-shadow(10px 10px 0 rgba(30, 27, 46, 0.35));
+    }
+    .bottom-cta {
+      position: absolute;
+      bottom: 240px;
+      left: 84px;
+      right: 84px;
+      padding: 20px 30px;
+      background: var(--ink);
+      color: #ffd166;
+      border: 6px solid #ffffff;
+      border-radius: 24px;
+      box-shadow: 0 12px 0 rgba(30, 27, 46, 0.35);
+      text-align: center;
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      z-index: 6;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div class="burst"></div>
+    <div class="comic-dots"></div>
+    <div class="vignette"></div>
+
+    <div class="grid-safe">
+      <div class="cartoon-badge top-pill">MR. NUT EXPLAINS</div>
+      <h1 class="thumb-title">SWALLOWED<span>GUM?!</span></h1>
+
+      <div class="hero-cluster">
+        <div class="gum-prop">
+          <svg viewBox="0 0 380 380" width="380" height="380">
+            <circle cx="190" cy="180" r="145" fill="#ff85b3" stroke="#1e1b2e" stroke-width="12"/>
+            <ellipse cx="140" cy="126" rx="44" ry="24" transform="rotate(-24 140 126)" fill="#ffffff" opacity="0.65"/>
+            <text x="190" y="205" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="78" fill="#1e1b2e">7 YRS?</text>
+          </svg>
+        </div>
+
+        <div class="myth-tag">MYTH!</div>
+
+        <div class="nut-crop">
+          <img src="../assets/anger.png" alt="Angry Mr. Nut">
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-cta">IT LEAVES IN 48 HOURS!</div>
+  </section>
+</body>
+</html>

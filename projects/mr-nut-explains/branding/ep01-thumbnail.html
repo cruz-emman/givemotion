@@ -1,0 +1,190 @@
+<!doctype html>
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="1">
+<head>
+  <link rel="stylesheet" href="../brand/kit.css">
+  <style>
+    .scene {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #ffd166;
+    }
+    .burst {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      width: 2600px;
+      height: 2600px;
+      margin: -1300px 0 0 -1300px;
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(255, 107, 53, 0.24) 0deg 10deg,
+        transparent 10deg 20deg
+      );
+    }
+    .vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, transparent 38%, rgba(201, 42, 42, 0.35) 100%);
+    }
+
+    /* Everything critical sits inside the center 1080x1080 grid-safe square (y: 420..1500) */
+    .grid-safe {
+      position: absolute;
+      top: 410px;
+      left: 44px;
+      right: 44px;
+      height: 1100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .top-pill {
+      padding: 12px 34px;
+      font-size: 36px;
+      background: var(--surface);
+      transform: rotate(-2deg);
+      margin-bottom: 18px;
+      z-index: 4;
+    }
+
+    .thumb-title {
+      text-align: center;
+      font-size: 132px;
+      line-height: 0.9;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #ffffff;
+      -webkit-text-stroke: 10px var(--ink);
+      paint-order: stroke fill;
+      text-shadow: 12px 12px 0 var(--ink);
+      margin: 0;
+      transform: rotate(-2deg);
+      z-index: 4;
+    }
+    .thumb-title span {
+      display: block;
+      color: #ff4d4d;
+      font-size: 146px;
+    }
+
+    /* Visual center stage: Watermelon + Red X + Big Angry Mr. Nut */
+    .hero-cluster {
+      position: relative;
+      width: 980px;
+      height: 670px;
+      margin-top: -10px;
+    }
+
+    .melon-wrap {
+      position: absolute;
+      right: 10px;
+      top: 45px;
+      width: 450px;
+      height: 360px;
+      transform: rotate(12deg);
+      z-index: 2;
+    }
+
+    .myth-tag {
+      position: absolute;
+      right: 48px;
+      top: 230px;
+      padding: 10px 28px;
+      background: #c92a2a;
+      color: #fff8eb;
+      border: 7px solid var(--ink);
+      border-radius: 18px;
+      box-shadow: 9px 9px 0 var(--ink);
+      font-size: 64px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      transform: rotate(10deg);
+      z-index: 5;
+    }
+
+    .nut-crop {
+      position: absolute;
+      left: -30px;
+      bottom: -30px;
+      width: 680px;
+      height: 640px;
+      overflow: hidden;
+      z-index: 3;
+    }
+    .nut-crop img {
+      position: absolute;
+      left: -45px;
+      top: 18px;
+      width: 860px;
+      height: 860px;
+      object-fit: contain;
+      filter: drop-shadow(10px 10px 0 rgba(30, 27, 46, 0.35));
+    }
+
+    /* Bottom banner inside lower 9:16 area */
+    .bottom-cta {
+      position: absolute;
+      bottom: 240px;
+      left: 84px;
+      right: 84px;
+      padding: 20px 30px;
+      background: var(--ink);
+      color: #ffd166;
+      border: 6px solid #ffffff;
+      border-radius: 24px;
+      box-shadow: 0 12px 0 rgba(30, 27, 46, 0.35);
+      text-align: center;
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      z-index: 6;
+    }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div class="burst"></div>
+    <div class="comic-dots"></div>
+    <div class="vignette"></div>
+
+    <div class="grid-safe">
+      <div class="cartoon-badge top-pill">MR. NUT EXPLAINS</div>
+      <h1 class="thumb-title">WATERMELON<span>SEEDS?!</span></h1>
+
+      <div class="hero-cluster">
+        <!-- Giant Cartoon Watermelon Slice + Red X -->
+        <div class="melon-wrap">
+          <svg viewBox="0 0 420 320" width="420" height="320">
+            <g transform="translate(210, 125)">
+              <path d="M-175 -30 A175 150 0 0 0 175 -30 Z" fill="#2f9e44" stroke="#1e1b2e" stroke-width="11" stroke-linejoin="round"/>
+              <path d="M-150 -30 A150 126 0 0 0 150 -30 Z" fill="#fff8eb" stroke="#1e1b2e" stroke-width="7"/>
+              <path d="M-134 -30 A134 110 0 0 0 134 -30 Z" fill="#ff595e" stroke="#1e1b2e" stroke-width="7"/>
+              <ellipse cx="-66" cy="14" rx="10" ry="16" transform="rotate(-18 -66 14)" fill="#1e1b2e"/>
+              <ellipse cx="66" cy="14" rx="10" ry="16" transform="rotate(20 66 14)" fill="#1e1b2e"/>
+              <ellipse cx="-22" cy="44" rx="9" ry="15" transform="rotate(-8 -22 44)" fill="#1e1b2e"/>
+              <ellipse cx="26" cy="42" rx="9" ry="15" transform="rotate(10 26 42)" fill="#1e1b2e"/>
+              <ellipse cx="0" cy="4" rx="9" ry="14" fill="#1e1b2e"/>
+            </g>
+            <!-- Bold Red X -->
+            <path d="M90 50 L330 260 M330 50 L90 260" stroke="#c92a2a" stroke-width="28" stroke-linecap="round"/>
+            <path d="M90 50 L330 260 M330 50 L90 260" stroke="#1e1b2e" stroke-width="6" stroke-linecap="round" opacity="0.25"/>
+          </svg>
+        </div>
+
+        <div class="myth-tag">MYTH!</div>
+
+        <!-- Huge Angry Waist-Up Mr. Nut PNG -->
+        <div class="nut-crop">
+          <img src="../assets/anger.png" alt="Angry Mr. Nut">
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-cta">STOP BELIEVING THIS LIE!</div>
+  </section>
+</body>
+</html>
